@@ -1,0 +1,66 @@
+{
+ "brand_note": "Your deep red, your gold and the little grand piano stay. They are also the colours inside a real piano: red felt, gold-painted iron frame. The ridged border, the script lettering, the yellow capitals and the black counter are just 2009.",
+ "recommended": "D2",
+ "directions": [
+  {
+   "id": "D1",
+   "name": "Tidy",
+   "why": "Same red page, readable type, one price. Safe, and nobody would mention it to anyone.",
+   "sample": "Piano tuning at home in Shropshire",
+   "bg": "#5a1a1a",
+   "ink": "#f7eedd",
+   "accent": "#c9a24a",
+   "on_accent": "#2b0d0d",
+   "palette": [
+    "#2b0d0d",
+    "#5a1a1a",
+    "#c9a24a",
+    "#f7eedd"
+   ],
+   "font": "'TeX Gyre Schola','Century Schoolbook',Georgia,serif",
+   "weight": 700,
+   "tracking": "-.02em",
+   "radius": "6px"
+  },
+  {
+   "id": "D2",
+   "name": "Lift the lid",
+   "why": "Your colours turn out to be the inside of a piano, so the page opens there and the visitor tunes a string. More to look at, and it asks people to touch it.",
+   "sample": "Is it you, or the piano?",
+   "bg": "#5a1a1a",
+   "ink": "#f7eedd",
+   "accent": "#c9a24a",
+   "on_accent": "#2b0d0d",
+   "palette": [
+    "#2b0d0d",
+    "#5a1a1a",
+    "#94192a",
+    "#c9a24a",
+    "#f7eedd"
+   ],
+   "font": "'TeX Gyre Schola','Century Schoolbook',Georgia,serif",
+   "weight": 700,
+   "tracking": "-.045em",
+   "radius": "8px"
+  },
+  {
+   "id": "D3",
+   "name": "Just the A",
+   "why": "One black screen, one gold string, almost no words. Striking, but a nervous parent may not know what it is.",
+   "sample": "Listen.",
+   "bg": "#160606",
+   "ink": "#f7eedd",
+   "accent": "#e6c878",
+   "on_accent": "#160606",
+   "palette": [
+    "#160606",
+    "#e6c878",
+    "#f7eedd"
+   ],
+   "font": "'Source Sans 3',sans-serif",
+   "weight": 600,
+   "tracking": "-.04em",
+   "radius": "0"
+  }
+ ]
+}

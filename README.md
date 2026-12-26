@@ -6,7 +6,7 @@
 
 Ask Claude to "make my site modern" and you get a nicer skin on the same page. This skill works out what your site should *do*, builds it, and lets you try each part before it goes in.
 
-[Watch the 37-second film](demo/landing-teardown-16x9.mp4)
+[Watch the 41-second film](demo/landing-teardown-16x9.mp4)
 
 ## How it works
 
@@ -53,9 +53,12 @@ The first run asks up to 11 short questions, once. Say "update profile" to chang
 | | |
 |---|---|
 | [`examples/sunnock`](examples/sunnock) | A fictional solar installer, 2014 to now. The old site, the [rebuilt site](examples/sunnock/run/site), the [studio](examples/sunnock/run/studio.html) and every document in between |
+| [`examples/tindlewick`](examples/tindlewick) | A fictional piano tuner, 2009 to now, rebuilt by a separate Claude that had only this skill, the old page and the profile. Turn the lever until the string stops wobbling |
 | [`assets/components`](assets/components) | Twelve working components with no dependencies |
 
 Download the repo and open the HTML files to use them. GitHub shows only their code.
+
+![A piano tuner's 2009 website beside its rebuild](demo/before-after-piano.png)
 
 ## What's in the box
 
@@ -72,6 +75,7 @@ Owners, freelancers and small agencies with a real business behind a tired site.
 ## Honest limits
 
 - It draws with code. If you need photography, it will ask you for real photos.
+- In the Claude app, the workspace may not be able to reach your site. Claude then reads it with its browser or web tools and works from a copy.
 - Forms are built and checked but not connected to your systems. The handover tells you what to connect.
 - Browser tests run in Chromium. Check Safari and Firefox yourself.
 - The scripts catch numbers and trust words. A plain sentence that's wrong needs the reviewer, or you.
@@ -83,6 +87,6 @@ Owners, freelancers and small agencies with a real business behind a tired site.
 python3 -m unittest discover tests
 ```
 
-48 script tests, plus one full live run on the example. Its [test report](examples/sunnock/run/qa-report.md) is included, with the four points still open.
+50 script tests, plus three full live runs: the two examples and one real public page. Test reports for [Sunnock](examples/sunnock/run/qa-report.md) and [Tindlewick](examples/tindlewick/run/qa-report.md) are included, with what is still open.
 
 MIT licence. Example companies are fictional.

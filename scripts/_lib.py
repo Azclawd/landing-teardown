@@ -41,10 +41,15 @@ class PageParser(HTMLParser):
         self.actions, self.fields, self.images, self.ids = [], [], [], {"top"}
         self.links, self.form_issues, self._form = [], [], None
         self._hidden, self._title, self._open = 0, False, []
+        self._off = None  # [tag, depth] while inside an element with the hidden attribute
 
     def handle_starttag(self, tag, attrs):
         a = {k: (v or "") for k, v in attrs}
         self.ids.update(v for v in (a.get("id"), a.get("name") if tag == "a" else "") if v)
+        if self._off and tag == self._off[0]:
+            self._off[1] += 1
+        elif "hidden" in a and not self._off and tag not in VOID:
+            self._off = [tag, 1]
         if tag == "title":
             self._title = True
         if tag in HIDDEN:
@@ -73,6 +78,11 @@ class PageParser(HTMLParser):
             self.images.append({"src": a.get("src", ""), "alt": a.get("alt") if "alt" in a else None})
 
     def handle_endtag(self, tag):
+        off = bool(self._off)
+        if self._off and tag == self._off[0]:
+            self._off[1] -= 1
+            if not self._off[1]:
+                self._off = None
         if tag == "title":
             self._title = False
         if tag in HIDDEN:
@@ -93,7 +103,7 @@ class PageParser(HTMLParser):
                 kind, _, extra, buf = self._open.pop(i)
                 label = re.sub(r"\s+", " ", "".join(buf)).strip()
                 if kind == "heading":
-                    self.headings.append({"level": extra, "text": label})
+                    self.headings.append({"level": extra, "text": label, **({"hidden": True} if off else {})})
                 else:
                     (self.actions if kind == "action" else self.links).append({"label": label, "href": extra, "tag": tag})
                 break

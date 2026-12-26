@@ -10,6 +10,8 @@ Interface readouts (a clock, a slider value) use data-ui="reason". They are list
 
 What it cannot do: spot a plain sentence that is false but has no number or trust word. The blind pass covers that.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 import re
 
@@ -65,7 +67,8 @@ def check(blocks, ledger, profile):
     bad, claims, proof = check_ledger(ledger, profile)
     refused = [squash(x) for x in dig(profile, "proof.not_true") or []]
     quotes = [squash(t["quote"]) for t in dig(profile, "proof.testimonials") or [] if t.get("permission")]
-    used, ui, gaps = set(), [], []
+    used, ui, gaps, phones = set(), [], [], set()
+    known = re.sub(r"\D", "", flat(profile.get("contact", {})))
     for b in blocks:
         text, ids = b["text"], b.get("claims", [])
         used.update(ids)
@@ -84,6 +87,9 @@ def check(blocks, ledger, profile):
         if b.get("quote") and squash(text).strip("\"' ") not in " ".join(quotes):
             bad.append(f"\"{short}\" is not a testimonial the owner has permission to use, word for word")
         elif not ids and PHONE.fullmatch(text) or (text.endswith("?") and not NUMBER.search(text)):
+            digits = re.sub(r"\D", "", text)
+            if len(digits) > 8 and digits not in known:
+                phones.add(text)
             continue  # A phone number or a plain question claims nothing.
         elif not ids and TRIGGER.search(text):
             bad.append(f"\"{short}\" makes a claim with no mark")
@@ -95,6 +101,8 @@ def check(blocks, ledger, profile):
            result("claims on the site", PASS, f"{len(used)} claims in use, all traced to the owner")]
     if gaps:
         out.append(result("proof gaps", FAIL, "unfinished placeholders on the page", gaps))
+    if phones:
+        out.append(result("contact details", WARN, "not confirmed in profile.contact", sorted(phones)))
     if ui:
         kinds = sorted(set(ui))
         out.append(result("interface readouts", PASS, f"{len(ui)} readouts not treated as claims: {', '.join(kinds)}"))

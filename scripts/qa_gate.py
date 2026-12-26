@@ -8,6 +8,8 @@ HOLD: a check failed, something is missing, or the blind pass is missing or has 
 SHIP WITH NOTES: nothing failed, but a person should look at something. SHIP: nothing left to say.
 The script sets the verdict. Fix the cause and run it again; do not argue with it in prose.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 import json
 from pathlib import Path

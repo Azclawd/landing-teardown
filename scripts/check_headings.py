@@ -6,6 +6,8 @@
 Fails on: no H1, more than one H1, a first heading that is not H1, a skipped level, an empty heading.
 One H1 and no skipped levels are this skill's house rule. WCAG treats them as good practice, not a pass/fail criterion.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 from pathlib import Path
 
@@ -27,7 +29,7 @@ def check(headings, label="heading order"):
         bad.append(f"first heading is H{headings[0]['level']}: \"{headings[0]['text']}\"")
     previous = headings[0]["level"]
     for h in headings:
-        if not h["text"]:
+        if not h["text"] and not h.get("hidden"):  # a panel not shown yet may be filled in by a script
             bad.append(f"empty H{h['level']}")
         if h["level"] > previous + 1:
             bad.append(f"jumps from H{previous} to H{h['level']}: \"{h['text']}\"")

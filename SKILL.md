@@ -54,6 +54,8 @@ python3 SKILL/scripts/extract_brand.py <url-or-file> --out <run>/work/brand.json
 
 Look at `desktop.png`, `mobile.png` and `fold.png` yourself. Then do the five-second test: what a stranger would say this is, what they need to understand, and the gap in one sentence. Score the twelve dimensions in `references/diagnosis-rubric.md`, with quotes and measurements. If a page is already strong (light-touch mode in the rubric), say so and propose few changes.
 
+**If the script cannot reach the address** (common in the Claude app, where the workspace often has no open internet), do not stop or send the user away. Open the page with your browser or web-reading tool instead, including the pages it links to for prices and terms. Write what is there, word for word, as `capture/source.html`, using the colours and type you can see. Run both scripts on that file, then replace `desktop.png` with a real screenshot if you have one. Say in the assessment that measurements come from a copy, and quote only what the live page said. Ask for screenshots only if no tool can open it.
+
 Without Playwright, or with only a screenshot or pasted copy, do what you can and record what was not measured.
 
 Write `01-assessment.md`: the test, what dates it, the scores, what to keep, and the reference patterns once you have them.

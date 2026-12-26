@@ -3,6 +3,8 @@
 
   python3 check_evidence.py --diagnosis work/diagnosis.json --page capture/page.json
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 
 from _lib import FAIL, PASS, UNCHECKED, WARN, finish, load_json, result, squash

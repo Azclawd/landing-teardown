@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "fictional": true,
+  "updated": "2026-12-26",
+  "product": {
+    "name": "Tindlewick Pianos",
+    "offer": "Tunes and repairs pianos in people's homes across Shropshire.",
+    "capabilities": [
+      "A tuning visit takes about 90 minutes",
+      "Tunes by ear, checked with an electronic tuner",
+      "Small repairs such as sticking keys are often done on the same visit",
+      "If a piano is more than a quarter tone flat it needs a pitch raise first, which adds a second visit",
+      "Tells owners plainly when a piano is not worth repairing"
+    ]
+  },
+  "audience": {
+    "who": "Parents whose child has started lessons and people who inherited a piano, in Shropshire, who can't tell whether it is out of tune or how bad it is",
+    "language": [
+      "is it me or the piano",
+      "it hasn't been touched in years"
+    ]
+  },
+  "traffic": {
+    "source": "Google search and piano teachers' recommendations",
+    "temperature": "warm",
+    "intent": "Find someone to tune a neglected piano and learn the cost",
+    "query": "piano tuner shropshire"
+  },
+  "goal": {
+    "action": "Book a tuning visit",
+    "cta": "Book a tuning",
+    "after_click": "Village or postcode, how long since it was last tuned, a day, then name and phone"
+  },
+  "pricing": {
+    "price": "£75 a tuning visit. A pitch raise is £45 extra",
+    "terms": [
+      "No travel charge within 20 miles of Ludlow",
+      "Pay on the day"
+    ]
+  },
+  "proof": {
+    "numbers": [
+      {
+        "claim": "In business since 1987",
+        "source": "Owner"
+      },
+      {
+        "claim": "312 pianos tuned in 2025",
+        "source": "Diary for 2025"
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "He played it for ten minutes afterwards. I hadn't heard it sound like that since Mum.",
+        "name": "Ruth Calloway",
+        "place": "Church Stretton",
+        "permission": true
+      }
+    ],
+    "logos": [],
+    "not_true": [
+      "best piano tuner",
+      "10,000 pianos",
+      "tuner to the stars",
+      "guaranteed for life",
+      "leading piano specialists"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "A digital piano",
+      "why_people_stay": "Never needs tuning"
+    },
+    {
+      "name": "Leaving it",
+      "why_people_stay": "Not sure it matters"
+    }
+  ],
+  "brand": {
+    "constraints": "Keep the name, the little grand piano logo, and the deep red and gold. The van is that colour.",
+    "tone": "Kind, unhurried, a bit wry"
+  },
+  "stack": "None. A plain HTML site is fine",
+  "taste": {
+    "love": [
+      {
+        "url": "https://linear.app",
+        "why": "So confident with so little"
+      }
+    ],
+    "hate": [
+      {
+        "url": "Sites with autoplaying music",
+        "why": "Obvious reasons"
+      }
+    ]
+  },
+  "unknown": [
+    "baseline"
+  ]
+}

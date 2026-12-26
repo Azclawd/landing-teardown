@@ -8,7 +8,7 @@ For each upgrade, make `previews/u3.html`: a small working page with their words
 
 Wording, removals and fixes need no preview. A before picture is enough.
 
-If the build is small, you can make the whole page first and point each preview at its section (`site/index.html#roof`), as the example does. Everything stays provisional until it is approved.
+If nobody is there to decide, go straight to the site and point the previews at it. If the build is small, you can make the whole page first and point each preview at its section (`site/index.html#roof`), as the example does. Everything stays provisional until it is approved.
 
 ## The studio
 

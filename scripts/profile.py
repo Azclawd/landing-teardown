@@ -6,6 +6,8 @@
 
 profile.json is the source of truth. profile.md is always generated, so the two cannot drift.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 from pathlib import Path
 
@@ -98,7 +100,7 @@ def main():
         done = sum(r["state"] in ("known", "skipped") for r in rows)
         print(f"{done} of {len(rows)} answered or skipped")
         for r in rows:
-            print(f"  [{r['state']}] {r['group']}" + (f": {r['question']}" if r["state"] in ("ask", "blocked") else ""))
+            print(f"  [{r['state']}] {r['group']}" + (f": {r['question']} (missing: {', '.join(r['missing'])})" if r["state"] in ("ask", "blocked") else ""))
         raise SystemExit(1 if any(r["state"] in ("ask", "blocked") and r["required"] for r in rows) else 0)
     skip = {"schema_version", "updated", "fictional", "unknown"}
     parts = ["# Landing page profile", "",

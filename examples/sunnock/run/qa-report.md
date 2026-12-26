@@ -29,7 +29,7 @@
 - **stock phrases**: none of 46 listed
 - **main button**: "Book a free survey" appears 2 times
 - **claims on the site**: 11 claims in use, all traced to the owner
-- **interface readouts**: 32 readouts not treated as claims: calculator, example house, form
+- **interface readouts**: 41 readouts not treated as claims: calculator, example house, form, visitor's own settings
 - **script errors**: none
 - **sideways scroll**: none from 320 to 1920px
 - **left invisible**: every block appears once reached
@@ -37,10 +37,10 @@
 - **keyboard control**: 4 sliders and 3 tabs work by keyboard and say what changed
 - **reduced motion hides nothing**: all content still shown
 - **reduced motion is still**: nothing moves by itself
-- **without JavaScript**: 90% of the wording is still readable
-- **layout shift**: 0 while scrolling (limit 0.1)
+- **without JavaScript**: 99% of the wording is still readable
+- **layout shift**: 0.0 while scrolling (limit 0.1)
 - **page weight**: 53KB unpacked
-- **contrast**: 75 pairs meet WCAG 2.2 AA
+- **contrast**: 72 pairs meet WCAG 2.2 AA
 - **tap targets**: all at least 24x24px
 - **form labels**: every field has one
 

@@ -6,6 +6,8 @@
 Reads work/upgrades.json, work/directions.json and work/claims.json. Writes studio.html in the run folder.
 Preview and screenshot paths are relative to the run folder. The page ends with a block of text to paste into the chat.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 import json
 from pathlib import Path

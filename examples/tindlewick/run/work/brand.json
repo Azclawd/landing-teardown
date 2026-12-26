@@ -1,0 +1,117 @@
+{
+  "source": "before/index.html",
+  "colours": [
+    {
+      "hex": "#2b0d0d",
+      "area": 0.971,
+      "text": 53,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#f5e6c8",
+      "area": 0,
+      "text": 696,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#e8c46a",
+      "area": 0,
+      "text": 0,
+      "action": 7,
+      "gradient": 0.008
+    },
+    {
+      "hex": "#8a6414",
+      "area": 0,
+      "text": 0,
+      "action": 7,
+      "gradient": 0.008
+    },
+    {
+      "hex": "#5a1a1a",
+      "area": 0.341,
+      "text": 0,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#ffff00",
+      "area": 0,
+      "text": 36,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#c9a24a",
+      "area": 0,
+      "text": 17,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#ffffff",
+      "area": 0,
+      "text": 10,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#000000",
+      "area": 0.006,
+      "text": 0,
+      "action": 0,
+      "gradient": 0
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Times New Roman",
+      "share": 0.98
+    },
+    {
+      "name": "Monotype Corsiva",
+      "share": 0.02
+    }
+  ],
+  "type_sizes": [
+    13,
+    16,
+    24,
+    30,
+    46
+  ],
+  "radii": [],
+  "logos": [],
+  "dated": [
+    "No phone layout: the viewport tag is missing",
+    "Scrolls sideways on a phone (808px wide at 390px)",
+    "Laid out with tables",
+    "1 retired HTML tags (font, center, marquee)",
+    "Body text in a default system font of its era",
+    "4 exclamation marks",
+    "Says 'best viewed at' or shows a visitor counter",
+    "Nothing on the page responds to the visitor",
+    "Nothing moves"
+  ],
+  "raw": {
+    "viewport": false,
+    "layoutTables": 1,
+    "bevel": 0,
+    "tshadow": 1,
+    "small": 76,
+    "centred": 0,
+    "year": null,
+    "exclaim": 4,
+    "oldTags": 1,
+    "webSafe": true,
+    "interactive": 0,
+    "animated": 0,
+    "ask": 0,
+    "bestViewed": true,
+    "widest": 800,
+    "moves": false,
+    "phone_width": 808
+  }
+}

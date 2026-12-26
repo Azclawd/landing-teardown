@@ -1,0 +1,61 @@
+{
+ "reviewer": "same-context",
+ "findings": [
+  {
+   "severity": "major",
+   "quote": "Is it you, or the piano?",
+   "issue": "A stranger is coming to my house and the page never says who. No name, no face.",
+   "status": "open",
+   "resolution": "Needs a fact: your name and a photo"
+  },
+  {
+   "severity": "major",
+   "quote": "If it isn’t worth repairing, we’ll tell you plainly",
+   "issue": "Do I still pay £75 to be told that?",
+   "status": "open",
+   "resolution": "Needs a fact from you"
+  },
+  {
+   "severity": "major",
+   "quote": "£120 in all",
+   "issue": "Is the second visit charged again? The two prices never say.",
+   "status": "fixed",
+   "resolution": "The total rested on a guess, so the page now shows £75 and £45 as you gave them"
+  },
+  {
+   "severity": "blocker",
+   "quote": "This form can’t send bookings yet",
+   "issue": "I answered four questions and only then learned that nothing was sent.",
+   "status": "fixed",
+   "resolution": "It now says so before the first question. Connecting the form removes the notice"
+  },
+  {
+   "severity": "major",
+   "quote": "After that it’s only you we can’t vouch for",
+   "issue": "A nervous beginner would take that personally.",
+   "status": "fixed",
+   "resolution": "Now \"Then it’s your turn.\""
+  },
+  {
+   "severity": "minor",
+   "quote": "Which day would suit?",
+   "issue": "Do you work Saturdays? Mornings?",
+   "status": "open",
+   "resolution": "Shows the next ten weekdays until you give your hours"
+  },
+  {
+   "severity": "minor",
+   "quote": "checked with an electronic tuner",
+   "issue": "Any tuner could say this.",
+   "status": "open",
+   "resolution": "True and useful to a first-timer, so it stays"
+  },
+  {
+   "severity": "minor",
+   "quote": "Tighter",
+   "issue": "On a phone the lever is thin for a thumb.",
+   "status": "fixed",
+   "resolution": "The grab area is wider than the lever, and Looser and Tighter do the same job"
+  }
+ ]
+}

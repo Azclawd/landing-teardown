@@ -85,6 +85,21 @@ class Claims(unittest.TestCase):
         self.assertEqual(self.go("Did you know 9 in 10 homes save?")[0]["status"], FAIL)
 
 
+class ColdRunFaults(unittest.TestCase):
+    """Faults found when the skill was used on a site it had never seen."""
+
+    def test_unconfirmed_phone_is_reported(self):
+        block = [{"text": "01632 960 377", "claims": []}]
+        names = lambda profile: [r["check"] for r in check_claims.check(block, {"claims": []}, profile)]
+        self.assertIn("contact details", names({}))
+        self.assertNotIn("contact details", names({"contact": {"phone": "01632 960377"}}))
+
+    def test_empty_heading_in_a_hidden_panel_is_fine(self):
+        good = "<h1>A</h1><div hidden><div></div><h2></h2></div><h2>B</h2>"
+        self.assertEqual(check_headings.check(parse_html(good)["headings"])[0]["status"], "PASS")
+        self.assertEqual(check_headings.check(parse_html("<h1>A</h1><h2></h2>")["headings"])[0]["status"], "FAIL")
+
+
 class Upgrades(unittest.TestCase):
     def setUp(self):
         self.data = read(DEMO / "run" / "work" / "upgrades.json")

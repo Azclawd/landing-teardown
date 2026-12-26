@@ -5,9 +5,12 @@ Scripts read these, so keep the field names. Complete versions are in `examples/
 ## profile.json
 Groups: `product`, `audience`, `traffic`, `goal`, `pricing`, `proof`, `alternatives`, `brand`, `stack`, `baseline`, `taste`, `unknown`.
 - `proof.numbers[]` `{claim, source}`; `proof.testimonials[]` `{quote, name, permission}`; `proof.logos[]`
+- Fields the script looks for: `product.name`, `product.offer`, `audience.who`, `traffic.source`, `traffic.temperature`, `traffic.intent`, `goal.action`, `goal.cta`, `pricing.price`, `proof.numbers`, `proof.testimonials`, `proof.logos`, `alternatives`, `brand.constraints`, `stack`, `baseline.conversion_rate`, `baseline.monthly_visitors`, `taste.love`, `taste.hate`. Add any others you find useful
 - `[]` means "asked, and there is none". A missing key means "not asked yet"
 - `proof.not_true[]`: short phrases that must never appear on the new site
 - `goal.cta`: exact words for the main button
+- `contact`: `{phone, email, hours, people[]}`. Confirm these with the owner. A phone number on the old site may be out of date
+- `site_facts[]`: true things about the new page itself, such as "The sound stays on your device" or "The example house is a 4.3 kWp worked example". You wrote the code, so you are the source
 - `product.access[]`: what it can see, change and store, if it connects to anything
 - `unknown[]`: groups the user skipped
 

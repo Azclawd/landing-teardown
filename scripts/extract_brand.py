@@ -15,7 +15,9 @@ from pathlib import Path
 JS = r"""
 () => {
   const vis = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 1 && r.height > 1 && s.visibility !== 'hidden' && s.display !== 'none'; };
-  const hex = c => { const m = c.match(/[\d.]+/g).map(Number); return m[3] === 0 ? null : '#' + m.slice(0,3).map(x => Math.round(x).toString(16).padStart(2,'0')).join(''); };
+  const pen = Object.assign(document.createElement('canvas'), {width: 1, height: 1}).getContext('2d', {willReadFrequently: true});
+  const nums = c => { if (/^rgba?\(/.test(c)) return c.match(/[\d.]+/g).map(Number); pen.clearRect(0, 0, 1, 1); pen.fillStyle = c; pen.fillRect(0, 0, 1, 1); const d = pen.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };
+  const hex = c => { const m = nums(c); return m[3] === 0 ? null : '#' + m.slice(0,3).map(x => Math.round(x).toString(16).padStart(2,'0')).join(''); };
   const col = {}, add = (c, role, n) => { if (!c) return; const k = col[c] ??= {hex: c, area: 0, text: 0, action: 0, gradient: 0}; k[role] += n; };
   const fonts = {}, sizes = {}, radii = {}, W = innerWidth, H = document.documentElement.scrollHeight, all = [...document.body.querySelectorAll('*'), document.body].filter(vis);
   let bevel = 0, tshadow = 0, small = 0, chars = 0, centred = 0;
@@ -30,13 +32,14 @@ JS = r"""
   }
   const logos = [...document.querySelectorAll('header img,header svg,[class*=logo] img,[class*=logo] svg,[id*=logo] img,[id*=head] img,[id*=head] svg,img[alt*=logo i]')].filter(vis).slice(0,4)
     .map(e => { const r = e.getBoundingClientRect(); return {kind: e.tagName.toLowerCase(), src: e.currentSrc || '', x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height), svg: e.tagName.toLowerCase() === 'svg' ? e.outerHTML.slice(0,3000) : ''}; });
-  const text = document.body.innerText, year = (text.match(/(?:©|copyright)[^\d]{0,20}(\d{4})/i) || [])[1];
+  const text = document.body.innerText, year = (text.match(/(?:©|\(c\)|copyright)[^\d]{0,20}(\d{4})/i) || [])[1];
   const layoutTables = [...document.querySelectorAll('table')].filter(t => !t.querySelector('th') && t.getBoundingClientRect().width > 600).length;
   return {colours: Object.values(col), fonts, sizes, radii, logos, chars,
     raw: {viewport: !!document.querySelector('meta[name=viewport]'), layoutTables, bevel, tshadow, small, centred, year: year ? +year : null, exclaim: (text.match(/!/g) || []).length,
       oldTags: document.querySelectorAll('font,center,marquee,blink').length, webSafe: /verdana|tahoma|trebuchet|comic|arial|times/i.test(Object.keys(fonts).join()),
       interactive: document.querySelectorAll('input[type=range],details,[role=tab],[role=slider],video,canvas,dialog').length, animated: document.getAnimations ? document.getAnimations().length : 0,
       ask: [...document.querySelectorAll('input:not([type=hidden]):not([type=submit]),select,textarea')].filter(vis).length,
+      deadLinks: [...document.querySelectorAll('a[href="#"],a[href=""]')].length, stale: (text.match(/(?:christmas|easter|summer|news|updated)[^\d\n]{0,40}(20[01]\d|202[0-3])/i) || [])[1] || null,
       bestViewed: /best viewed|visitor counter|under construction/i.test(text), widest: Math.max(...[...document.body.children].filter(vis).map(e => Math.round(e.getBoundingClientRect().width)))}};
 }
 """
@@ -80,6 +83,8 @@ def dated(raw, chars):
         (raw["exclaim"] >= 4, f"{raw['exclaim']} exclamation marks"),
         (raw["bestViewed"], "Says 'best viewed at' or shows a visitor counter"),
         (bool(raw["year"]) and raw["year"] < 2022, f"Copyright line says {raw['year']}"),
+        (raw.get("deadLinks", 0) > 1, f"{raw.get('deadLinks')} links go nowhere"),
+        (bool(raw.get("stale")), f"Old notice still up, from {raw.get('stale')}"),
         (raw["interactive"] == 0, "Nothing on the page responds to the visitor"),
         (raw["animated"] == 0 and not raw["moves"], "Nothing moves"),
     ]

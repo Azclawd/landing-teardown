@@ -1,0 +1,42 @@
+{
+ "decided_by": "default",
+ "direction": "D2",
+ "choices": {
+  "U0": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U1": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U2": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U4": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U3": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U5": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U6": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U7": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  },
+  "U8": {
+   "choice": "yes",
+   "note": "recommended; nobody was there to ask"
+  }
+ }
+}

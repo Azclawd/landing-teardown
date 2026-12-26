@@ -1,0 +1,715 @@
+{
+  "pairs": [
+    {
+      "name": "Skip to content",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 19,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Book a tuning",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 17,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Is it you,",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 119.52,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "We tune and repair pianos in people’s homes across Shropshir",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 23.04,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Book a tuning",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 19,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Check your own piano",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 19,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "turn me",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 17,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "One string in this A has slipped. Press the A, then turn the",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(38, 11, 11)",
+      "size_px": 25,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "6.1",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(38, 11, 11)",
+      "size_px": 30,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "wobbles a second",
+      "fg": "rgb(226, 205, 176)",
+      "bg": "rgb(38, 11, 11)",
+      "size_px": 17,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Looser",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(38, 11, 11)",
+      "size_px": 17,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "A",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(148, 25, 42)",
+      "size_px": 20,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Now check yours",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 76,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Take this page to your piano. Play the marked A, the white k",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 23.76,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Listen to my piano",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(43, 13, 13)",
+      "size_px": 19,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Match it by ear",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 19,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "The microphone is only used while it listens, and the sound ",
+      "fg": "rgb(91, 53, 48)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 19,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Suppose it’s about a third of the way down to the next key.",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 30,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "£75",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 86.4,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "one visit",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 19,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "£75",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 344,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "for a tuning visit",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 50,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Takes",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 19,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "Ludlow",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 20,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Church Stretton",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 15,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "Every key, one at a time",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 76,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Sunk, and unevenly",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 28,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "An example piano. Press its keys to hear where it’s got to.",
+      "fg": "rgb(217, 195, 164)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 19,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "First, how bad is it?",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 56,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "If it has sunk more than a quarter tone it needs a pitch rai",
+      "fg": "rgb(236, 220, 196)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 23,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "“He played it for ten minutes afterwards. I hadn’t heard it ",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 89.28,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Ruth Calloway, Church Stretton",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 22,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "In business since 1987.",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 20,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Is it too late?",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 27,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Not necessarily. If it’s more than a quarter tone flat it ne",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 19,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Book a tuning",
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(148, 25, 42)",
+      "size_px": 76,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "£75 a visit, paid on the day. Four short questions, then we ",
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(148, 25, 42)",
+      "size_px": 23.76,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Online booking isn’t switched on yet. Answer these, then rin",
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(148, 25, 42)",
+      "size_px": 20,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "01632 960 377",
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(148, 25, 42)",
+      "size_px": 20,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Where’s the piano?",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 36,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "That A at the top is still out, by the way.",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 37.44,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Put it right",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 19,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "Tindlewick",
+      "fg": "rgb(201, 162, 74)",
+      "bg": "rgb(43, 13, 13)",
+      "size_px": 224.64,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Tindlewick Pianos, Shropshire. A fictional business.",
+      "fg": "rgb(217, 195, 164)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 17,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Tindlewick (over a picture)",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(66, 19, 19)",
+      "size_px": 24,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Pianos (over a picture)",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(65, 19, 19)",
+      "size_px": 24,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Check yours (over a picture)",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(69, 19, 19)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Price (over a picture)",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(73, 22, 20)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "The visit (over a picture)",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(79, 35, 32)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Questions (over a picture)",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(74, 27, 25)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "01632 960 377 (over a picture)",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(72, 21, 20)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Skip to content",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Is it you,",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 56.16,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "We tune and repair pianos in people’s homes across Shropshir",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 19,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Check your own piano",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 18,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "One string in this A has slipped. Press the A, then turn the",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(38, 11, 11)",
+      "size_px": 20,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "6.1",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(38, 11, 11)",
+      "size_px": 28,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "wobbles a second",
+      "fg": "rgb(226, 205, 176)",
+      "bg": "rgb(38, 11, 11)",
+      "size_px": 16,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Now check yours",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 38,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Take this page to your piano. Play the marked A, the white k",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 20,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "The microphone is only used while it listens, and the sound ",
+      "fg": "rgb(91, 53, 48)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Suppose it’s about a third of the way down to the next key.",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 23,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "£75",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 58,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "one visit",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 18,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "£75",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 150,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "for a tuning visit",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 32,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Takes",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 18,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "Church Stretton",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(201, 162, 74)",
+      "size_px": 17,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "Every key, one at a time",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 38,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Sunk, and unevenly",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 22,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "An example piano. Press its keys to hear where it’s got to.",
+      "fg": "rgb(217, 195, 164)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 16,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "First, how bad is it?",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 32,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "If it has sunk more than a quarter tone it needs a pitch rai",
+      "fg": "rgb(236, 220, 196)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 19,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "“He played it for ten minutes afterwards. I hadn’t heard it ",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(90, 26, 26)",
+      "size_px": 36,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Is it too late?",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 21,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Not necessarily. If it’s more than a quarter tone flat it ne",
+      "fg": "rgb(43, 13, 13)",
+      "bg": "rgb(247, 238, 221)",
+      "size_px": 18,
+      "weight": 400,
+      "kind": "text"
+    },
+    {
+      "name": "Book a tuning",
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(148, 25, 42)",
+      "size_px": 38,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "That A at the top is still out, by the way.",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 24,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Put it right",
+      "fg": "rgb(247, 238, 221)",
+      "bg": "rgb(22, 6, 6)",
+      "size_px": 18,
+      "weight": 600,
+      "kind": "text"
+    },
+    {
+      "name": "Tindlewick",
+      "fg": "rgb(201, 162, 74)",
+      "bg": "rgb(43, 13, 13)",
+      "size_px": 60.84,
+      "weight": 700,
+      "kind": "text"
+    },
+    {
+      "name": "Tindlewick (over a picture)",
+      "fg": "rgb(230, 200, 120)",
+      "bg": "rgb(76, 23, 22)",
+      "size_px": 22,
+      "weight": 700,
+      "kind": "text"
+    }
+  ],
+  "desktop": {
+    "unmeasured_text": [],
+    "hidden_text": [],
+    "small_targets": [],
+    "target_count": 23,
+    "unlabelled_fields": 0,
+    "overflow_px": 0,
+    "page_height": 8183,
+    "first_screen": [
+      "Skip to content",
+      "Pianos",
+      "Check yours",
+      "Price",
+      "The visit",
+      "Questions",
+      "01632 960 377",
+      "Book a tuning",
+      "Is it you,",
+      "or the piano?",
+      "We tune and repair pianos in people’s homes across Shropshire. £75 a visit, and it takes about 90 minutes.",
+      "Book a tuning",
+      "Check your own piano",
+      "turn me",
+      "One string in this A has slipped. Press the A, then turn the lever until the wobble stops.",
+      "6.1",
+      "wobbles a second",
+      "Looser",
+      "Tighter",
+      "Tuning lever",
+      "A"
+    ],
+    "requests": 1,
+    "transfer_kb": 0,
+    "images_without_size": 0
+  },
+  "mobile": {
+    "unmeasured_text": [],
+    "hidden_text": [],
+    "small_targets": [],
+    "target_count": 17,
+    "unlabelled_fields": 0,
+    "overflow_px": 0,
+    "page_height": 7983,
+    "first_screen": [
+      "Skip to content",
+      "Is it you,",
+      "or the piano?",
+      "We tune and repair pianos in people’s homes across Shropshire. £75 a visit, and it takes about 90 minutes.",
+      "Book a tuning",
+      "Check your own piano",
+      "turn me",
+      "One string in this A has slipped. Press the A, then turn the lever until the wobble stops.",
+      "6.1",
+      "wobbles a second",
+      "Looser",
+      "Tighter",
+      "Tuning lever",
+      "A"
+    ],
+    "requests": 1,
+    "transfer_kb": 0,
+    "images_without_size": 0
+  }
+}

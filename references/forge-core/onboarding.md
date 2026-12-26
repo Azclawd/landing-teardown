@@ -36,6 +36,8 @@ Ask in this order. Use a question card with options where the interface has one,
 
 A full set is 11 groups. Most people answer 7 to 9, because the page or repo fills the rest.
 
+With question 4, confirm the contact details: phone, email, hours, and who the customer will meet. Save them in `contact`.
+
 ## Branches
 
 - **Cold ad:** ask for the exact ad headline or search term. Message match cannot be scored without it.

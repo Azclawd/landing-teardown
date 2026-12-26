@@ -8,6 +8,8 @@
 Input file: {"pairs": [{"name", "fg", "bg", "size_px", "weight", "kind"}]}, kind is "text" or "ui".
 AA needs 4.5:1 for text, 3:1 for large text (24px, or 18.66px bold) and 3:1 for UI parts.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 
 from _lib import FAIL, PASS, UNCHECKED, contrast, finish, load_json, parse_colour, result

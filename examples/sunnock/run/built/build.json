@@ -8,7 +8,7 @@
     "1440": 0,
     "1920": 0
   },
-  "cls": 0,
+  "cls": 0.0,
   "invisible_after_scroll": [],
   "blocks": [
     {
@@ -591,6 +591,126 @@
       "claims": [],
       "ui": "",
       "quote": false
+    },
+    {
+      "text": "At 13:20 the battery is full, so the spare power goes to the grid.",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "13:20",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "0.6 kW",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "14",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "3,600 kWh",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "5,645kWh a year from your roof",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "£10,660guide price, fitted. £7,260 without the battery",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "4,407kWh made in 2025",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Fourteen panels, split between east and west.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Less at midday, more at breakfast and teatime.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We’ll bring your numbers: 14 panels facing south, with a battery.",
+      "claims": [],
+      "ui": "visitor's own settings",
+      "quote": false
+    },
+    {
+      "text": "1,275kWh made in 2025",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Six panels facing north-east, with a tall oak behind.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We advised against this one. The owner wanted it anyway.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Enter a full postcode, like CT5 1AB.",
+      "claims": [],
+      "ui": "form",
+      "quote": false
     }
   ],
   "unnamed": [],
@@ -611,8 +731,9 @@
     "buttons": 9
   },
   "dead_controls": [],
+  "after_use": 15,
   "errors": [],
-  "without_js": 0.9,
+  "without_js": 0.99,
   "reduced_hidden": [],
   "reduced_still": true,
   "moves_after_6s": true,

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<!-- FICTIONAL. Tindlewick Pianos is an invented business. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tindlewick Pianos: piano tuning at home in Shropshire, £75</title>
+<meta name="description" content="Is it you, or the piano? Tune a string and hear the difference, then check your own. Piano tuning and small repairs at home across Shropshire. £75 a visit.">
+<meta name="theme-color" content="#4a1414">
+<meta property="og:title" content="Is it you, or the piano?">
+<meta property="og:description" content="Tune a string and hear the difference. Tindlewick Pianos, Shropshire.">
+<meta property="og:image" content="img/share.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 60'%3E%3Cpath d='M8 54V24Q8 6 30 6Q46 6 46 20Q46 30 58 32Q64 34 64 54Z' fill='%23c9a24a'/%3E%3Cpath d='M8 46H64M16 46v8M24 46v8M32 46v8M40 46v8M48 46v8M56 46v8' stroke='%232b0d0d' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="Tindlewick Pianos, home">
+    <svg width="46" height="40" viewBox="0 0 70 60" aria-hidden="true"><path d="M8 54V24Q8 6 30 6Q46 6 46 20Q46 30 58 32Q64 34 64 54Z" fill="#c9a24a"/><path d="M8 46H64M16 46v8M24 46v8M32 46v8M40 46v8M48 46v8M56 46v8" stroke="#2b0d0d" stroke-width="2"/></svg>
+    <span>Tindlewick <span class="opt">Pianos</span></span></a>
+  <nav aria-label="Main"><a href="#yours">Check yours</a><a href="#price">Price</a><a href="#visit">The visit</a><a href="#questions">Questions</a></nav>
+  <a class="tel" href="tel:+441632960377">01632 960 377</a>
+  <a class="btn small" href="#book">Book a tuning</a>
+</header>
+<main id="main">
+
+<section class="hero" id="hero" data-upgrade="U1" aria-labelledby="h1">
+  <canvas id="inside" aria-hidden="true"></canvas>
+  <canvas id="live" aria-hidden="true"></canvas>
+  <div class="pitch">
+    <h1 id="h1"><span class="ln" data-t="Is it you,">Is it you,</span> <span class="ln" data-t="or the piano?">or the piano?</span></h1>
+    <p data-claim="C7 C10 C11">We tune and repair pianos in people’s homes across Shropshire. £75 a visit, and it takes about 90 minutes.</p>
+    <div class="acts"><a class="btn" href="#book">Book a tuning</a><a class="link" href="#yours">Check your own piano</a></div>
+  </div>
+  <div class="lever" id="lever" aria-hidden="true">
+    <svg viewBox="-40 -330 80 372" overflow="visible">
+      <defs>
+        <linearGradient id="gs" x1="0" x2="1"><stop offset="0" stop-color="#6f6a68"/><stop offset=".3" stop-color="#fffaf0"/><stop offset=".55" stop-color="#b3aca6"/><stop offset="1" stop-color="#48413f"/></linearGradient>
+        <linearGradient id="gw" x1="0" x2="1"><stop offset="0" stop-color="#2a0c08"/><stop offset=".28" stop-color="#a24a2c"/><stop offset=".42" stop-color="#d98a5a"/><stop offset=".55" stop-color="#7d2f1c"/><stop offset="1" stop-color="#210805"/></linearGradient>
+        <linearGradient id="gb" x1="0" x2="1"><stop offset="0" stop-color="#7a5a1c"/><stop offset=".35" stop-color="#fff0b8"/><stop offset=".6" stop-color="#c9a24a"/><stop offset="1" stop-color="#5e4210"/></linearGradient>
+        <radialGradient id="gh" cx=".36" cy=".32" r=".8"><stop offset="0" stop-color="#fffaf0"/><stop offset=".4" stop-color="#bdb6b0"/><stop offset="1" stop-color="#3c3634"/></radialGradient>
+        <filter id="soft" x="-1" y="-.2" width="3" height="1.4"><feGaussianBlur stdDeviation="7"/></filter>
+      </defs>
+      <g class="shade" filter="url(#soft)" opacity=".62"><path d="M-13-322Q-19-250-9-196V0H9V-196Q19-250 13-322Z" fill="#120202"/><circle r="24" fill="#120202"/></g>
+      <path d="M-5.5-190H5.5V-10H-5.5Z" fill="url(#gs)"/>
+      <path d="M0-326C13-326 17-312 16-292C15-262 9-240 9-208H-9C-9-240-15-262-16-292C-17-312-13-326 0-326Z" fill="url(#gw)"/>
+      <path d="M-10-210H10L8-188H-8Z" fill="url(#gb)"/><path d="M-10-204H10" stroke="#5e4210" stroke-width="1.5"/>
+      <circle r="22" fill="url(#gh)" stroke="#2a2423" stroke-width="1"/>
+      <path id="star" d="M0-11L3-3L11 0L3 3L0 11L-3 3L-11 0L-3-3Z" fill="#241c1b" transform="scale(1.05)"/>
+      <circle class="ring" r="31" fill="none"/>
+      <rect class="grab" x="-40" y="-336" width="80" height="376" fill="transparent"/>
+    </svg>
+  </div>
+  <p class="nudge" id="nudge" aria-hidden="true">turn me</p>
+  <div class="fall">
+    <div class="fall-in">
+      <p class="say" id="say" role="status" data-claim="C9 C13">One string in this A has slipped. Press the A, then turn the lever until the wobble stops.</p>
+      <div class="tools" id="tools">
+        <p class="beat" data-ui="live reading"><b id="beat">6.1</b><span>wobbles a second</span></p>
+        <button type="button" class="tool" id="loose">Looser</button>
+        <button type="button" class="tool" id="tight">Tighter</button>
+        <button type="button" class="tool" id="again" hidden>Knock it out again</button>
+        <button type="button" class="tool icon" id="mute" aria-pressed="false" aria-label="Sound off"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="off" d="M15.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <label class="vh" for="cents">Tuning lever</label><input class="vh" id="cents" type="range" min="-60" max="20" step="1" value="-24">
+      </div>
+    </div>
+  </div>
+  <div class="keys" id="keys"></div>
+</section>
+
+<section class="yours" id="yours" data-upgrade="U2" aria-labelledby="h-yours">
+  <div class="wrap grid">
+    <div class="intro">
+      <h2 id="h-yours">Now check yours</h2>
+      <p class="lead">Take this page to your piano. Play the marked A, the white key between the second and third of a group of three black ones, and let it ring.</p>
+      <div class="acts">
+        <button class="btn dark" type="button" id="listen" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Listen to my piano</span></button>
+        <button class="btn line" type="button" id="hear" hidden>Match it by ear</button>
+      </div>
+      <p class="hint" id="hint" role="status">The microphone is only used while it listens, and the sound stays on your device.</p>
+    </div>
+    <div class="gauge">
+      <div class="big-keys" id="bigkeys">
+        <svg viewBox="100 0 620 340" aria-hidden="true">
+          <defs>
+            <linearGradient id="iv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe2c8"/><stop offset=".9" stop-color="#fffaf0"/><stop offset=".94" stop-color="#e4d4b4"/><stop offset="1" stop-color="#b99f74"/></linearGradient>
+            <linearGradient id="eb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0404"/><stop offset=".08" stop-color="#4a3a38"/><stop offset=".14" stop-color="#1b1010"/><stop offset=".88" stop-color="#150b0b"/><stop offset="1" stop-color="#050202"/></linearGradient>
+            <linearGradient id="ebf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a4a47"/><stop offset=".2" stop-color="#241616"/><stop offset="1" stop-color="#0a0404"/></linearGradient>
+          </defs>
+          <rect x="-150" y="0" width="326" height="334" rx="8" fill="url(#iv)"/><rect x="182" y="0" width="634" height="334" rx="8" fill="url(#iv)"/>
+          <path d="M182 0H360V226H182Z" fill="#2b0d0d" opacity=".18"/><path d="M644 0H720V226H644Z" fill="#2b0d0d" opacity=".12"/>
+          <path d="M20 0H340V206Q340 214 332 214H28Q20 214 20 206Z" fill="url(#eb)"/><path d="M32 176H328L336 208H24Z" fill="url(#ebf)"/>
+          <path d="M660 0H990V214H668Q660 214 660 206Z" fill="url(#eb)"/><path d="M672 176H990V208H664Z" fill="url(#ebf)"/>
+          <path d="M500 0V286" stroke="#2b0d0d" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+          <text x="500" y="316" text-anchor="middle" class="kn">A</text><text x="180" y="150" text-anchor="middle" class="kn light">A♭</text>
+        </svg>
+        <div class="mark" id="mark" aria-hidden="true"><i></i><b>yours</b></div>
+        <label class="vh" for="mine">How far your A is from a true A</label>
+        <input id="mine" type="range" min="-100" max="30" step="1" value="-35">
+      </div>
+      <div class="verdict" aria-live="polite" data-claim="C11 C12 C13 C15">
+        <p class="v-say" id="v-say" data-ui="your setting">Suppose it’s here: about a third of the way down to the next key.</p>
+        <p class="v-cost"><b id="v-cost">£75</b><span id="v-visits">one visit</span></p>
+        <p class="v-note" id="v-note">Slide the string to try another. Past the edge of the black key it’s more than a quarter tone flat, and that needs a pitch raise.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price" data-upgrade="U4" aria-labelledby="h-price">
+  <div class="wrap grid">
+    <div class="sum">
+      <h2 id="h-price" data-claim="C11"><span class="huge">£75</span> for a tuning visit</h2>
+      <dl>
+        <div data-claim="C10"><dt>Takes</dt><dd>about 90 minutes</dd></div>
+        <div data-claim="C12 C13"><dt>If it’s more than a quarter tone flat</dt><dd>£45 extra for a pitch raise first, which adds a second visit</dd></div>
+        <div data-claim="C15"><dt>Pay</dt><dd>on the day</dd></div>
+      </dl>
+    </div>
+    <figure class="map">
+      <svg viewBox="-225 -272 490 490" role="img" aria-label="Map of south Shropshire with a ring twenty miles around Ludlow" data-claim="C14">
+        <g fill="none" stroke="#2b0d0d"><circle class="rip" r="50" opacity=".55" stroke-width="1.5"/><circle class="rip" r="100" opacity=".45" stroke-width="1.5"/><circle class="rip" r="150" opacity=".35" stroke-width="1.5"/></g>
+        <circle r="200" fill="#2b0d0d" fill-opacity=".07" stroke="#2b0d0d" stroke-width="4"/>
+        <g class="in"><circle r="9"/><circle cx="-38" cy="-118" r="6"/><circle cx="-50" cy="-50" r="6"/><circle cx="-118" cy="-86" r="6"/><circle cx="-132" cy="-37" r="6"/><circle cx="100" cy="-8" r="6"/></g>
+        <g class="out"><circle cx="126" cy="-115" r="5"/><circle cx="68" cy="-157" r="5"/><circle cx="-15" cy="-234" r="5"/><circle cx="114" cy="-214" r="5"/></g>
+        <g class="pl"><text x="0" y="30" text-anchor="middle" class="l">Ludlow</text><text x="-28" y="-113">Church Stretton</text><text x="-40" y="-45">Craven Arms</text><text x="-108" y="-81">Bishop’s Castle</text><text x="-122" y="-32">Clun</text><text x="100" y="15" text-anchor="middle">Cleobury</text><text x="100" y="31" text-anchor="middle">Mortimer</text>
+        <text x="136" y="-110">Bridgnorth</text><text x="78" y="-152">Much Wenlock</text><text x="-5" y="-229">Shrewsbury</text><text x="124" y="-209">Telford</text><text x="0" y="186" text-anchor="middle" class="l">20 miles</text></g>
+      </svg>
+      <figcaption data-claim="C14">No travel charge within 20 miles of Ludlow. If you’re at an open circle, ask when you book.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="visit" id="visit" data-upgrade="U3" aria-labelledby="h-visit">
+  <div class="wrap"><h2 id="h-visit">Every key, one at a time</h2></div>
+  <div class="stage"><p class="stage-cap wrap" data-ui="example piano"><b id="stagesay">Sunk, and unevenly</b><span>An example piano. Press its keys to hear where it’s got to.</span></p><canvas id="row" aria-hidden="true"></canvas></div>
+  <ol class="steps wrap">
+    <li><h3>First, how bad is it?</h3><p data-claim="C13 C17">If it has sunk more than a quarter tone it needs a pitch raise, which adds a second visit. And if it isn’t worth repairing, we’ll tell you plainly.</p></li>
+    <li><h3>Then we tune, by ear</h3><p data-claim="C8 C10">The same listening you did at the top of this page, key after key, checked with an electronic tuner. About 90 minutes in all.</p></li>
+    <li><h3>That key that sticks</h3><p data-claim="C16">Small repairs, a sticking key for one, are often done on the same visit.</p></li>
+    <li><h3>Then somebody plays it</h3><p data-claim="C15">You pay on the day. Then it’s your turn.</p></li>
+  </ol>
+</section>
+
+<section class="ruth" id="ruth" aria-label="From a customer" data-upgrade="U5">
+  <div class="wrap">
+    <blockquote data-claim="C18"><p>“He played it for ten minutes afterwards. I hadn’t heard it sound like that since Mum.”</p><footer>Ruth Calloway, Church Stretton</footer></blockquote>
+    <svg class="wire" id="wire" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40H1200"/></svg><p class="count" data-claim="C19 C20"><span>In business since 1987.</span> <span>312 pianos tuned in 2025.</span></p>
+  </div>
+</section>
+
+<section class="faq" id="questions" data-upgrade="U6" aria-labelledby="h-faq">
+  <div class="wrap grid">
+    <h2 id="h-faq">It hasn’t been touched in years</h2>
+    <div>
+      <details open><summary>Is it too late?</summary><p data-claim="C11 C12 C13 C17">Not necessarily. If it’s more than a quarter tone flat it needs a pitch raise first, which is £45 extra and adds a second visit. If it isn’t worth repairing, we’ll say so.</p></details>
+      <details><summary>My child has only just started. Does it matter?</summary><p>We think so. It’s hard to know you’ve played the right note when the right note is wrong. Check one key, further up this page, before you decide.</p></details>
+      <details><summary>Wouldn’t a digital piano be simpler?</summary><p data-claim="C21">In one way, yes: it never needs tuning. If that’s what matters most, buy one with our blessing. If there’s already a piano in the house, try tuning that first.</p></details>
+      <details><summary data-claim="C14">What if I’m further than 20 miles from Ludlow?</summary><p data-claim="C14">There may be a travel charge, so give us your village when you book and ask. Within 20 miles there isn’t one.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book" data-upgrade="U7" aria-labelledby="h-book">
+  <div class="wrap grid">
+    <div class="book-l"><h2 id="h-book">Book a tuning</h2><p class="lead" data-claim="C11 C15">£75 a visit, paid on the day. Four short questions, then we agree a time.</p><p class="carry" id="carry" data-ui="visitor's own reading" hidden></p>
+    <p class="or" id="offline">Online booking isn’t switched on yet. Answer these, then ring us with the summary.</p>
+    <p class="or">Prefer to talk? <a href="tel:+441632960377">01632 960 377</a></p></div>
+    <form id="form" data-ui="form" action="#book" method="post" novalidate>
+      <ol class="prog" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+      <fieldset class="pane"><legend>Where’s the piano?</legend><label for="pc">Village or postcode</label><input id="pc" name="place" autocomplete="postal-code" required aria-describedby="e-pc n-pc"><p class="err" id="e-pc"></p><p class="note" id="n-pc" role="status" data-claim="C14"></p><button class="btn next" type="button">Next: when it was last tuned</button></fieldset>
+      <fieldset class="pane" aria-describedby="e-since"><legend>When was it last tuned?</legend><div class="opts"><label><input type="radio" name="since" value="In the last year or two"><span>In the last year or two</span></label><label><input type="radio" name="since" value="Longer ago than that"><span>Longer ago than that</span></label><label><input type="radio" name="since" value="Not in living memory"><span>Not in living memory</span></label><label><input type="radio" name="since" value="No idea"><span>No idea, it came with the house</span></label></div><p class="err" id="e-since"></p><div class="two"><button class="back" type="button">Back</button><button class="btn next" type="button">Next: pick a day</button></div></fieldset>
+      <fieldset class="pane" aria-describedby="e-day"><legend>Which day would suit?</legend><div class="days" id="days"><label for="dayx">Day</label><input id="dayx" name="day" type="text"></div><p class="err" id="e-day"></p><div class="two"><button class="back" type="button">Back</button><button class="btn next" type="button">Next: your details</button></div></fieldset>
+      <fieldset class="pane"><legend>Who shall we ask for?</legend><label for="nm">Name</label><input id="nm" name="name" autocomplete="name" required aria-describedby="e-nm"><p class="err" id="e-nm"></p><label for="ph">Phone, so we can agree the time</label><input id="ph" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-ph"><p class="err" id="e-ph"></p><div class="two"><button class="back" type="button">Back</button><button class="btn" type="submit">Book a tuning</button></div></fieldset>
+      <div class="done" id="done" tabindex="-1" hidden><p id="donep"></p><ul id="donel"></ul><a class="btn" id="donecall" href="tel:+441632960377">Call 01632 960 377</a></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap"><p class="parting" id="parting" role="status" data-ui="hero reading">That A at the top is still out, by the way.</p><a class="link" id="putright" href="#hero">Put it right</a></div>
+  <div class="nameboard"><span>Tindlewick</span></div>
+  <div class="keys" id="keys2"></div>
+  <div class="wrap small-print"><span>Tindlewick Pianos, Shropshire. A fictional business.</span><a href="tel:+441632960377">01632 960 377</a></div>
+</footer>
+<script src="tone.js"></script><script src="piano.js"></script><script src="page.js"></script>
+</body></html>

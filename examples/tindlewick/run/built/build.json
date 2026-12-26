@@ -1,0 +1,699 @@
+{
+  "source": "examples/tindlewick/run/site/index.html",
+  "overflow": {
+    "320": 0,
+    "390": 0,
+    "768": 0,
+    "1024": 0,
+    "1440": 0,
+    "1920": 0
+  },
+  "cls": 0.005,
+  "invisible_after_scroll": [],
+  "blocks": [
+    {
+      "text": "Skip to content",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Tindlewick Pianos",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Check yours",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Price",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "The visit",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Questions",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "01632 960 377",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Book a tuning",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Is it you, or the piano?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We tune and repair pianos in people’s homes across Shropshire. £75 a visit, and it takes about 90 minutes.",
+      "claims": [
+        "C7",
+        "C10",
+        "C11"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Book a tuning",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Check your own piano",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "One string in this A has slipped. Press the A, then turn the lever until the wobble stops.",
+      "claims": [
+        "C9",
+        "C13"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "6.1wobbles a second",
+      "claims": [],
+      "ui": "live reading",
+      "quote": false
+    },
+    {
+      "text": "Looser",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Tighter",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Tuning lever",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "A",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Now check yours",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Take this page to your piano. Play the marked A, the white key between the second and third of a group of three black ones, and let it ring.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Listen to my piano",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Match it by ear",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "The microphone is only used while it listens, and the sound stays on your device.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "How far your A is from a true A",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Suppose it’s about a third of the way down to the next key.",
+      "claims": [
+        "C11",
+        "C12",
+        "C13",
+        "C15"
+      ],
+      "ui": "your setting",
+      "quote": false
+    },
+    {
+      "text": "£75one visit",
+      "claims": [
+        "C11",
+        "C12",
+        "C13",
+        "C15"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Slide the string to try another. Past the edge of the black key it’s more than a quarter tone flat, and that needs a pitch raise.",
+      "claims": [
+        "C11",
+        "C12",
+        "C13",
+        "C15"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "£75 for a tuning visit",
+      "claims": [
+        "C11"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Takes",
+      "claims": [
+        "C10"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "about 90 minutes",
+      "claims": [
+        "C10"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "If it’s more than a quarter tone flat",
+      "claims": [
+        "C12",
+        "C13"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "£45 extra for a pitch raise first, which adds a second visit",
+      "claims": [
+        "C12",
+        "C13"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Pay",
+      "claims": [
+        "C15"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "on the day",
+      "claims": [
+        "C15"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Ludlow",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Church Stretton",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Craven Arms",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Bishop’s Castle",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Clun",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Cleobury",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Mortimer",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Bridgnorth",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Much Wenlock",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Shrewsbury",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Telford",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "20 miles",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "No travel charge within 20 miles of Ludlow. If you’re at an open circle, ask when you book.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Every key, one at a time",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Ready to playAn example piano. Press its keys to hear where it’s got to.",
+      "claims": [],
+      "ui": "example piano",
+      "quote": false
+    },
+    {
+      "text": "First, how bad is it?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "If it has sunk more than a quarter tone it needs a pitch raise, which adds a second visit. And if it isn’t worth repairing, we’ll tell you plainly.",
+      "claims": [
+        "C13",
+        "C17"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Then we tune, by ear",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "The same listening you did at the top of this page, key after key, checked with an electronic tuner. About 90 minutes in all.",
+      "claims": [
+        "C8",
+        "C10"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "That key that sticks",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Small repairs, a sticking key for one, are often done on the same visit.",
+      "claims": [
+        "C16"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Then somebody plays it",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "You pay on the day. Then it’s your turn.",
+      "claims": [
+        "C15"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "“He played it for ten minutes afterwards. I hadn’t heard it sound like that since Mum.”",
+      "claims": [
+        "C18"
+      ],
+      "ui": "",
+      "quote": true
+    },
+    {
+      "text": "In business since 1987. 312 pianos tuned in 2025.",
+      "claims": [
+        "C19",
+        "C20"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "It hasn’t been touched in years",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Is it too late?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Not necessarily. If it’s more than a quarter tone flat it needs a pitch raise first, which is £45 extra and adds a second visit. If it isn’t worth repairing, we’ll say so.",
+      "claims": [
+        "C11",
+        "C12",
+        "C13",
+        "C17"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "My child has only just started. Does it matter?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We think so. It’s hard to know you’ve played the right note when the right note is wrong. Check one key, further up this page, before you decide.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Wouldn’t a digital piano be simpler?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "In one way, yes: it never needs tuning. If that’s what matters most, buy one with our blessing. If there’s already a piano in the house, try tuning that first.",
+      "claims": [
+        "C21"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "What if I’m further than 20 miles from Ludlow?",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "There may be a travel charge, so give us your village when you book and ask. Within 20 miles there isn’t one.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Book a tuning",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "£75 a visit, paid on the day. Four short questions, then we agree a time.",
+      "claims": [
+        "C11",
+        "C15"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Online booking isn’t switched on yet. Answer these, then ring us with the summary.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "01632 960 377",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Where’s the piano?",
+      "claims": [],
+      "ui": "form",
+      "quote": false
+    },
+    {
+      "text": "Village or postcode",
+      "claims": [],
+      "ui": "form",
+      "quote": false
+    },
+    {
+      "text": "Next: when it was last tuned",
+      "claims": [],
+      "ui": "form",
+      "quote": false
+    },
+    {
+      "text": "That A at the top is still out, by the way.",
+      "claims": [],
+      "ui": "hero reading",
+      "quote": false
+    },
+    {
+      "text": "Put it right",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "A",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "01632 960 377",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Hear the wobble? That’s one string arguing with its neighbours. Keep going.",
+      "claims": [
+        "C9",
+        "C13"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "5.1wobbles a second",
+      "claims": [],
+      "ui": "live reading",
+      "quote": false
+    },
+    {
+      "text": "So it’s about a third of the way down to the next key.",
+      "claims": [
+        "C11",
+        "C12",
+        "C13",
+        "C15"
+      ],
+      "ui": "your setting",
+      "quote": false
+    },
+    {
+      "text": "One key is a clue, not a verdict. The rest may have moved more, or less.",
+      "claims": [
+        "C11",
+        "C12",
+        "C13",
+        "C15"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Sunk, and unevenlyAn example piano. Press its keys to hear where it’s got to.",
+      "claims": [],
+      "ui": "example piano",
+      "quote": false
+    },
+    {
+      "text": "We’ll note that your A was 31 cents flat. That suggests one visit, £75.",
+      "claims": [],
+      "ui": "visitor's own reading",
+      "quote": false
+    },
+    {
+      "text": "You’ve left the A 20 cents flat. It’ll bother us.",
+      "claims": [],
+      "ui": "hero reading",
+      "quote": false
+    },
+    {
+      "text": "5.6wobbles a second",
+      "claims": [],
+      "ui": "live reading",
+      "quote": false
+    },
+    {
+      "text": "You’ve left the A 22 cents flat. It’ll bother us.",
+      "claims": [],
+      "ui": "hero reading",
+      "quote": false
+    },
+    {
+      "text": "No microphone, so match it by ear instead: press the other button and slide until ours sounds like yours.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Play ours again",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Slide the string and we’ll play it. Stop when ours matches yours.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Tell us the village or postcode so we know where to come.",
+      "claims": [],
+      "ui": "form",
+      "quote": false
+    }
+  ],
+  "unnamed": [],
+  "upgrades": [
+    "U1",
+    "U2",
+    "U4",
+    "U3",
+    "U5",
+    "U6",
+    "U7"
+  ],
+  "counts": {
+    "ranges": 2,
+    "tabs": 0,
+    "details": 4,
+    "forms": 1,
+    "buttons": 15
+  },
+  "dead_controls": [],
+  "after_use": 13,
+  "errors": [],
+  "without_js": 0.91,
+  "reduced_hidden": [],
+  "reduced_still": true,
+  "moves_after_6s": true,
+  "has_pause": true,
+  "weight_kb": 26
+}

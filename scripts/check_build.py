@@ -7,6 +7,8 @@ Checks: script errors, sideways scroll at six widths, content with JavaScript of
 motion, layout shift, names on every control, keyboard control of sliders and tabs, blocks left invisible after scrolling,
 long-running motion with no pause button, page weight. Writes build.json and screenshots.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 import json
 import re
@@ -20,13 +22,14 @@ HIDDEN = """() => { const out = []; for (const e of document.querySelectorAll('h
   if (!e.getClientRects().length) continue; let o = 1; for (let n = e; n; n = n.parentElement) o *= +getComputedStyle(n).opacity;
   if (o < .5) out.push(e.innerText.trim().slice(0, 60)); } return out; }"""
 BLOCKS = """() => { const out = [], T = 'h1,h2,h3,h4,p,li,dt,dd,summary,label,legend,button,a,td,th,figcaption,output,text';
+  const inside = e => [...e.querySelectorAll('[data-claim]')].map(n => n.dataset.claim).join(' ');
   const near = (e, a) => { const n = e.closest('[' + a + ']'); return n ? n.getAttribute(a) : ''; };
   for (const e of document.body.querySelectorAll(T)) { if (e.closest('[aria-hidden=true],[hidden],script,style') || e.querySelector(T)) continue;
     const t = e.textContent.replace(/\\s+/g, ' ').trim(); if (!t || (!e.getClientRects().length && !e.closest('details'))) continue;
-    out.push({text: t, claims: near(e, 'data-claim').split(/[ ,]+/).filter(Boolean), ui: near(e, 'data-ui'), quote: !!e.closest('blockquote') && !e.closest('footer,cite,figcaption')}); }
+    out.push({text: t, claims: (near(e, 'data-claim') + ' ' + inside(e)).split(/[ ,]+/).filter(Boolean), ui: near(e, 'data-ui'), quote: !!e.closest('blockquote') && !e.closest('footer,cite,figcaption')}); }
   return out; }"""
 NAMES = """() => [...document.querySelectorAll('a[href],button,input:not([type=hidden]),select,textarea,summary,[role=tab],[role=slider]')].filter(e => e.getClientRects().length)
-  .filter(e => !(e.innerText?.trim() || e.getAttribute('aria-label') || e.getAttribute('aria-labelledby') || e.labels?.length || e.title)).map(e => e.outerHTML.slice(0, 90))"""
+  .filter(e => !(e.innerText?.trim() || e.textContent.trim() || e.getAttribute('aria-label') || e.getAttribute('aria-labelledby') || e.labels?.length || e.title)).map(e => e.outerHTML.slice(0, 90))"""
 
 
 def open_page(browser, url, width=1440, height=900, **ctx):
@@ -71,6 +74,7 @@ def examine(source, out):
             d["unnamed"] = pg.evaluate(NAMES)
             d["upgrades"] = pg.evaluate("[...new Set([...document.querySelectorAll('[data-upgrade]')].flatMap(e => e.dataset.upgrade.split(/[ ,]+/)))]")
             d["counts"] = pg.evaluate("({ranges: document.querySelectorAll('input[type=range],[role=slider]').length, tabs: document.querySelectorAll('[role=tab]').length, details: document.querySelectorAll('details').length, forms: document.forms.length, buttons: document.querySelectorAll('button').length})")
+            words = set(re.findall(r"[a-z']{4,}", pg.evaluate("[...document.querySelectorAll('h1,h2,h3,p,summary,legend,label')].filter(e => e.getClientRects().length && !e.closest('[hidden]') && (!e.closest('details:not([open])') || e.tagName === 'SUMMARY')).map(e => e.textContent).join(' ')").lower()))
             dead = []
             for i in range(d["counts"]["ranges"]):
                 h = pg.locator("input[type=range],[role=slider]").nth(i)
@@ -98,8 +102,25 @@ def examine(source, out):
                 if tabs.nth(1).get_attribute("aria-selected") != "true":
                     dead.append("tabs do not move with arrow keys")
             d["dead_controls"] = dead
+            # Words written by a script only show once someone uses the page, so use it and read again.
+            known = {x["text"] for x in d["blocks"]}
+            d["after_use"] = 0
+            def read_again():
+                for x in pg.evaluate(BLOCKS):
+                    if x["text"] not in known:
+                        known.add(x["text"])
+                        d["blocks"].append(x)
+                        d["after_use"] += 1
+            read_again()
+            buttons = pg.locator("main button:not([type=submit]):visible, main summary:visible, main [role=tab]:visible")
+            for i in range(min(buttons.count(), 40)):
+                try:
+                    buttons.nth(i).click(timeout=400)
+                    pg.wait_for_timeout(120)
+                    read_again()
+                except Exception:  # Covered or gone after an earlier click. Nothing to read.
+                    continue
             d["errors"] = pg.errors
-            words = set(re.findall(r"[a-z']{4,}", pg.evaluate("[...document.querySelectorAll('h1,h2,h3,p,summary,legend,label')].filter(e => !e.closest('details:not([open])') || e.tagName === 'SUMMARY').map(e => e.textContent).join(' ')").lower()))
             pg.context.close()
             pg = open_page(b, url, java_script_enabled=False)
             seen = set(re.findall(r"[a-z']{4,}", pg.locator("body").inner_text().lower()))

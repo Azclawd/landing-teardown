@@ -8,6 +8,8 @@ Each upgrade: id, title, kind, problem, evidence, proposal, why, impact, confide
 kind is fix, content, component, motion or interaction. motion and interaction also need a "motion" block:
 {"what", "trigger", "why", "reduced"}. do_first marks anything untrue, unsafe or broken.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 from pathlib import Path
 

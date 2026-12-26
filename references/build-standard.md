@@ -30,10 +30,12 @@ Start each section from the question the visitor has at that point. Headings mak
 
 - [ ] Real content everywhere, with no "lorem", no "your text here", and no `#` links except ones you list in the handover
 - [ ] Every control works by mouse, touch and keyboard, and says what changed
-- [ ] Form: labels, helpful errors, a clear end. If no backend is connected, say so in the handover
+- [ ] Form: labels, helpful errors, a clear end. If no backend is connected, never pretend it was sent. End with a summary to copy and the phone number or email, put the address to fill in at the top of the script, and say so in the handover
 - [ ] 320 to 1920px wide with nothing cut off
 - [ ] JavaScript off: still readable
 - [ ] Reduced motion: complete and still
+- [ ] The main subject stands apart from its background in **every** state and colour choice, not only the first
+- [ ] No small persuasive extra that the owner never said, such as who it's good for or why. Scripts miss these
 - [ ] Text over pictures readable in **every** state, not only the first
 - [ ] Title, description, language, and a link preview image if there is one
 - [ ] Old addresses redirect, if pages were removed

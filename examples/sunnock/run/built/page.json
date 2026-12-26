@@ -45,7 +45,8 @@
     },
     {
       "level": 3,
-      "text": "That’s the demo"
+      "text": "That’s the demo",
+      "hidden": true
     }
   ],
   "actions": [

@@ -57,14 +57,6 @@
       "kind": "text"
     },
     {
-      "name": "Time of day",
-      "fg": "rgb(255, 255, 255)",
-      "bg": "rgb(11, 31, 58)",
-      "size_px": 19,
-      "weight": 400,
-      "kind": "text"
-    },
-    {
       "name": "Midnight",
       "fg": "rgb(180, 196, 217)",
       "bg": "rgb(11, 31, 58)",
@@ -93,14 +85,6 @@
       "fg": "rgb(255, 255, 255)",
       "bg": "rgb(11, 31, 58)",
       "size_px": 18,
-      "weight": 400,
-      "kind": "text"
-    },
-    {
-      "name": "Month",
-      "fg": "rgb(255, 255, 255)",
-      "bg": "rgb(29, 53, 87)",
-      "size_px": 19,
       "weight": 400,
       "kind": "text"
     },
@@ -470,14 +454,6 @@
       "bg": "rgb(11, 31, 58)",
       "size_px": 40,
       "weight": 700,
-      "kind": "text"
-    },
-    {
-      "name": "Month",
-      "fg": "rgb(255, 255, 255)",
-      "bg": "rgb(29, 53, 87)",
-      "size_px": 18,
-      "weight": 400,
       "kind": "text"
     },
     {

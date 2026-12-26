@@ -1,0 +1,299 @@
+{
+ "profile_used": "offer, capabilities, prices, terms, proof and the not-true list",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Leading specialists",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "You told us this isn't true.",
+   "action": "Removed",
+   "on_old_site": "the leading piano specialists in the Midlands",
+   "question": "Leading by what measure?"
+  },
+  {
+   "id": "C2",
+   "text": "Best in Shropshire",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "You told us this isn't true.",
+   "action": "Removed. A named customer speaks instead",
+   "on_old_site": "THE BEST PIANO TUNER IN SHROPSHIRE!!",
+   "question": "Did anyone award this?"
+  },
+  {
+   "id": "C3",
+   "text": "10,000 pianos",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "You told us this isn't true. Your 2025 diary shows 312.",
+   "action": "Now says 312 pianos tuned in 2025",
+   "on_old_site": "Over 10,000 pianos tuned!",
+   "question": "What do your diaries say?"
+  },
+  {
+   "id": "C4",
+   "text": "Tuner to the stars",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "You told us this isn't true.",
+   "action": "Removed",
+   "on_old_site": "Tuner to the stars!",
+   "question": "Which ones, and would they say so?"
+  },
+  {
+   "id": "C5",
+   "text": "Lifetime guarantee",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "You told us this isn't true, and no other guarantee is on record.",
+   "action": "Removed. The new page says nothing about guarantees",
+   "on_old_site": "All work fully guaranteed for life.",
+   "question": "What do you do if someone rings back a week later?"
+  },
+  {
+   "id": "C6",
+   "text": "Very competitive prices",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "Nothing to compare against.",
+   "action": "Replaced with the actual prices",
+   "on_old_site": "very competitive prices",
+   "question": "Compared with whom?"
+  },
+  {
+   "id": "C7",
+   "text": "Tunes and repairs pianos in people's homes across Shropshire",
+   "status": "supported",
+   "evidence": [
+    "product.offer"
+   ],
+   "reason": "Matches your saved profile.",
+   "action": "Kept, first line of the page",
+   "on_old_site": "Piano Tuning - Piano Repairs Shropshire",
+   "question": "Still both, and still the whole county?"
+  },
+  {
+   "id": "C8",
+   "text": "Tunes by ear, checked with an electronic tuner",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[1]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C9",
+   "text": "One key done in the demonstration; the other 87 in about 90 minutes",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[0]"
+   ],
+   "reason": "",
+   "action": "",
+   "derivation": "A standard piano has 88 keys: 88 - 1 = 87. Some older pianos have 85."
+  },
+  {
+   "id": "C10",
+   "text": "A tuning visit takes about 90 minutes",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[0]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C11",
+   "text": "£75 a tuning visit",
+   "status": "supported",
+   "evidence": [
+    "pricing.price"
+   ],
+   "reason": "You have a set price.",
+   "action": "Now the biggest thing in its section",
+   "on_old_site": "Please telephone for a quotation",
+   "question": "Can the price go on the page?"
+  },
+  {
+   "id": "C12",
+   "text": "A pitch raise is £45 extra",
+   "status": "supported",
+   "evidence": [
+    "pricing.price"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C13",
+   "text": "More than a quarter tone flat needs a pitch raise first, which adds a second visit",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[3]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C14",
+   "text": "No travel charge within 20 miles of Ludlow",
+   "status": "supported",
+   "evidence": [
+    "pricing.terms[0]"
+   ],
+   "reason": "",
+   "action": "",
+   "derivation": "Towns placed by map coordinates, in straight-line miles from Ludlow. Bridgnorth and Much Wenlock are about 17, too close to the line by road, so they are drawn as \"ask\"."
+  },
+  {
+   "id": "C15",
+   "text": "Pay on the day",
+   "status": "supported",
+   "evidence": [
+    "pricing.terms[1]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C16",
+   "text": "Small repairs such as sticking keys are often done on the same visit",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[2]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C17",
+   "text": "Tells owners plainly when a piano is not worth repairing",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[4]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C18",
+   "text": "Ruth Calloway's quote",
+   "status": "supported",
+   "evidence": [
+    "proof.testimonials[0]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C19",
+   "text": "In business since 1987",
+   "status": "supported",
+   "evidence": [
+    "proof.numbers[0]"
+   ],
+   "reason": "Confirmed in your profile.",
+   "action": "Date kept, slogan dropped",
+   "on_old_site": "Bringing Harmony To Your Home Since 1987",
+   "question": "Is 1987 right?"
+  },
+  {
+   "id": "C20",
+   "text": "312 pianos tuned in 2025",
+   "status": "supported",
+   "evidence": [
+    "proof.numbers[1]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C21",
+   "text": "A digital piano never needs tuning",
+   "status": "supported",
+   "evidence": [
+    "alternatives[0]"
+   ],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C23",
+   "text": "Mrs B quote",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "No name or permission on record.",
+   "action": "Replaced with Ruth Calloway",
+   "on_old_site": "\"Lovely man, piano sounds great\" - Mrs B.",
+   "question": "Who is she, and may we use her name?"
+  },
+  {
+   "id": "C24",
+   "text": "5 stars",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "Nobody can trace it.",
+   "action": "Removed",
+   "on_old_site": "\"5 stars\" - Anon",
+   "question": "Where was this left?"
+  },
+  {
+   "id": "C25",
+   "text": "Tunes every make and model",
+   "status": "gap",
+   "evidence": [],
+   "reason": "Not in your profile.",
+   "action": "Left off until you say",
+   "on_old_site": "All makes and models catered for",
+   "question": "Is there anything you turn away?"
+  },
+  {
+   "id": "C26",
+   "text": "Sells pianos",
+   "status": "gap",
+   "evidence": [],
+   "reason": "The link goes nowhere and your profile doesn't mention it.",
+   "action": "Left off until you say",
+   "on_old_site": "Pianos For Sale (menu)",
+   "question": "Do you still sell pianos?"
+  },
+  {
+   "id": "C27",
+   "text": "Regular tuning keeps a piano in perfect condition",
+   "status": "gap",
+   "evidence": [],
+   "reason": "\"Perfect\" can't be promised, and no interval is on record.",
+   "action": "Left off. How often to tune would be worth adding",
+   "on_old_site": "A piano should be tuned regularly to keep it in perfect condition",
+   "question": "How often do you tell people, and may we quote you?"
+  },
+  {
+   "id": "C28",
+   "text": "Closed for Christmas 2011",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "Fifteen years out of date.",
+   "action": "Removed",
+   "on_old_site": "We will be closed for Christmas 2011.",
+   "question": ""
+  },
+  {
+   "id": "C29",
+   "text": "A neglected piano costs £120 in all (if the second visit is not charged again)",
+   "status": "gap",
+   "evidence": [],
+   "reason": "",
+   "action": ""
+  },
+  {
+   "id": "C30",
+   "text": "What someone pays if the piano turns out not to be worth repairing",
+   "status": "gap",
+   "evidence": [],
+   "reason": "",
+   "action": ""
+  }
+ ]
+}

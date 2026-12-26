@@ -3,6 +3,8 @@
 
   python3 fact_check.py run/work/claims.json --profile landing-teardown/profile.json --out run/02-fact-check.md
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 from pathlib import Path
 

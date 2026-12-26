@@ -7,6 +7,8 @@
 Writes page.json always. Writes desktop.png, mobile.png, fold.png and measured.json when Playwright is installed.
 Without Playwright it still reads the HTML, and says what it could not measure.
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 import json
 import re
@@ -20,7 +22,11 @@ from _lib import contrast, parse_html
 
 MEASURE = r"""
 () => {
-  const rgb = c => { const m = c.match(/[\d.]+/g).map(Number); return m.length > 3 ? m : [...m, 1]; };
+  const pen = Object.assign(document.createElement('canvas'), {width: 1, height: 1}).getContext('2d', {willReadFrequently: true}), known = {};
+  const rgb = c => {                      // color-mix, oklch and friends are not written as 0 to 255, so let the browser convert them
+    if (/^rgba?\(/.test(c)) { const m = c.match(/[\d.]+/g).map(Number); return m.length > 3 ? m : [...m, 1]; }
+    if (!known[c]) { pen.clearRect(0, 0, 1, 1); pen.fillStyle = c; pen.fillRect(0, 0, 1, 1); const d = pen.getImageData(0, 0, 1, 1).data; known[c] = [d[0], d[1], d[2], d[3] / 255]; }
+    return known[c]; };
   const over = (f, b) => [0,1,2].map(i => f[i]*f[3] + b[i]*(1-f[3])).concat(1);
   const lum = c => { const f = x => (x/=255) <= .04045 ? x/12.92 : ((x+.055)/1.055)**2.4;
                      return .2126*f(c[0]) + .7152*f(c[1]) + .0722*f(c[2]); };
@@ -28,6 +34,7 @@ MEASURE = r"""
   const hex = c => 'rgb(' + c.slice(0,3).map(Math.round).join(', ') + ')';
   const seen = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e);
                       return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && +s.opacity > .05; };
+  const tucked = e => { for (let n = e; n && n !== document.body; n = n.parentElement) { const r = n.getBoundingClientRect(), s = getComputedStyle(n); if (r.width <= 2 || r.height <= 2 || s.clip.startsWith('rect(0') || s.clipPath === 'inset(50%)' || +s.opacity < .05) return true; } return false; };
   const picture = [];
   const backdrops = el => {               // every colour the text could be sitting on
     const layers = []; let solid = false;
@@ -36,7 +43,7 @@ MEASURE = r"""
       if (s.backgroundImage.includes('url(')) return null;
       const thin = s.backgroundSize.split(' ').some(v => v.endsWith('px') && parseFloat(v) < 6);   // an underline, not a backdrop
       if (s.backgroundImage.includes('gradient') && !thin) {
-        const stops = s.backgroundImage.match(/rgba?\([^)]+\)/g);
+        const stops = s.backgroundImage.match(/(?:rgba?|color|oklch|oklab|lab|lch)\([^)]+\)/g);
         if (!stops) return null;
         layers.push(stops.map(rgb)); if (stops.map(rgb).every(c => c[3] === 1)) { solid = true; break; }
       }
@@ -63,13 +70,15 @@ MEASURE = r"""
     if (!bgs) { const r = e.getBoundingClientRect(); if (r.y >= 0 && r.bottom <= innerHeight) picture.push({name: t.slice(0,60), box: [r.x, r.y, r.width, r.height], colour: rgb(s.color), size_px: parseFloat(s.fontSize), weight: +s.fontWeight || 400}); else unmeasured.push(t.slice(0,60)); continue; }
     const fg = rgb(s.color);
     const worst = bgs.map(b => [ratio(over(fg,b), b), b]).sort((a,b) => a[0]-b[0])[0];
-    if (parseFloat(s.fontSize) < 6 || worst[0] < 1.1) { hidden.push(t); continue; }
+    if (e.closest('svg')) { if (worst[0] < 1.1) continue; }
+    else if (tucked(e)) continue;      // written for screen readers on purpose
+    else if (parseFloat(s.fontSize) < 6 || worst[0] < 1.1) { hidden.push(t); continue; }
     const p = {name: t.slice(0,60), fg: hex(over(fg, worst[1])), bg: hex(worst[1]),
                size_px: parseFloat(s.fontSize), weight: +s.fontWeight || 400, kind: 'text'};
     pairs[[p.fg,p.bg,p.size_px,p.weight].join('|')] ??= p;
   }
   const targets = [...document.querySelectorAll('a[href],button,input:not([type=hidden]),select,textarea,[role=button]')].filter(seen);
-  const small = targets.filter(e => { const r = e.getBoundingClientRect(); return r.width < 24 || r.height < 24; })
+  const small = targets.filter(e => { const r = e.getBoundingClientRect(); return (r.width < 24 || r.height < 24) && !tucked(e); })
     .filter(e => !(e.tagName === 'A' && getComputedStyle(e).display === 'inline' && e.parentElement.innerText.trim().length > e.innerText.trim().length + 25))
     .map(e => { const r = e.getBoundingClientRect(); return `${(e.innerText||e.name||e.tagName).trim().slice(0,40)}: ${Math.round(r.width)}x${Math.round(r.height)}`; });
   const unlabelled = [...document.querySelectorAll('input:not([type=hidden]),select,textarea')].filter(seen)
@@ -194,7 +203,7 @@ def main():
         try:
             html = fetch(args.source)
         except (OSError, urllib.error.URLError) as err:
-            raise SystemExit(f"Could not read {args.source}: {err}. Ask for screenshots or pasted copy instead.")
+            raise SystemExit(f"Could not read {args.source}: {err}.\nOpen it with a browser or web-reading tool, save its exact content as <run>/capture/source.html, and run this on that file. If nothing can open it, ask for screenshots.")
     page = parse_html(html)
     # Text a visitor cannot see is not evidence. Keep it apart so nobody quotes it as page copy.
     page["hidden_text"] = hidden

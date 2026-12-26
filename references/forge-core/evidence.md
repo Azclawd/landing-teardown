@@ -60,6 +60,10 @@ You can show an invented sample of the product working, such as a message or an 
 
 If a line follows directly from a recorded fact, cite the fact and put the reasoning in `derivation`. If it needs a second assumption, ask.
 
+## Facts about the page, and common knowledge
+
+What the new page itself does goes in `site_facts` in the profile, and is cited from there. For general knowledge that anyone can look up ("a piano has 88 keys"), add it to `site_facts` with a link to the source. Do not type a bare number into `derivation` to get past the script: that field is for sums.
+
 ## Gaps
 
 A gap never appears on the page. Design the section so it works without it, and ask. If the page needs many missing facts, it is resting on proof that does not exist, so rewrite it to need less.

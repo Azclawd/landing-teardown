@@ -1,0 +1,149 @@
+{
+ "mode": "full",
+ "five_second": {
+  "understood": "Someone in Shropshire does something with pianos, or did in 2009.",
+  "must_understand": "A tuner will come to my house, it costs £75, and he can tell me whether my piano is the problem.",
+  "gap": "The visitor's real question, \"is it me or the piano?\", is never asked or answered."
+ },
+ "dimensions": [
+  {
+   "id": "message_match",
+   "score": 3,
+   "evidence": [
+    {
+     "type": "quote",
+     "text": "WELCOME TO OUR WEBSITE"
+    },
+    {
+     "type": "observation",
+     "text": "The search is \"piano tuner shropshire\""
+    }
+   ],
+   "why": "Right trade and county, but a welcome banner is the headline and the cost is missing."
+  },
+  {
+   "id": "headline_specificity",
+   "score": 2,
+   "evidence": [
+    {
+     "type": "quote",
+     "text": "Bringing Harmony To Your Home"
+    }
+   ],
+   "why": "Any tuner, or any choir, could say it."
+  },
+  {
+   "id": "hierarchy",
+   "score": 2,
+   "evidence": [
+    {
+     "type": "observation",
+     "text": "Logo, seven gold buttons, starred welcome and yellow capitals all shout at one level"
+    }
+   ],
+   "why": "Nothing leads the eye to the phone number."
+  },
+  {
+   "id": "proof",
+   "score": 0,
+   "evidence": [
+    {
+     "type": "quote",
+     "text": "Over 10,000 pianos tuned!"
+    },
+    {
+     "type": "quote",
+     "text": "Tuner to the stars!"
+    }
+   ],
+   "why": "You have confirmed these are untrue."
+  },
+  {
+   "id": "objections",
+   "score": 1,
+   "evidence": [
+    {
+     "type": "quote",
+     "text": "Please telephone for a quotation"
+    }
+   ],
+   "why": "Cost, time and \"is it worth saving?\" all go unanswered."
+  },
+  {
+   "id": "cta_friction",
+   "score": 2,
+   "evidence": [
+    {
+     "type": "quote",
+     "text": "answerphone, please leave a message"
+    }
+   ],
+   "why": "The only route is a phone call to a machine, at an unknown price."
+  },
+  {
+   "id": "mobile",
+   "score": 1,
+   "evidence": [
+    {
+     "type": "measurement",
+     "text": "808px wide on a 390px phone"
+    }
+   ],
+   "why": "Parents searching on a phone see half a table."
+  },
+  {
+   "id": "accessibility",
+   "score": 4,
+   "evidence": [
+    {
+     "type": "measurement",
+     "text": "Menu text is 3.36:1 at the dark end of its button, needs 4.5:1"
+    }
+   ],
+   "why": "Body text is readable, the menu is not reliably."
+  },
+  {
+   "id": "performance",
+   "score": null,
+   "evidence": [],
+   "reason": "Measured from a local file, so there is no network cost to score. It is tiny: no images or scripts."
+  },
+  {
+   "id": "visual_taste",
+   "score": 2,
+   "evidence": [
+    {
+     "type": "observation",
+     "text": "Ridged border, bevelled buttons, script heading with a hard shadow"
+    }
+   ],
+   "why": "The colours are worth keeping. The finish belongs to 2009."
+  },
+  {
+   "id": "engagement",
+   "score": 1,
+   "evidence": [
+    {
+     "type": "measurement",
+     "text": "Seven menu links, all going nowhere"
+    }
+   ],
+   "why": "Nothing responds."
+  },
+  {
+   "id": "currency",
+   "score": 1,
+   "evidence": [
+    {
+     "type": "quote",
+     "text": "This site is best viewed in Internet Explorer 7."
+    },
+    {
+     "type": "quote",
+     "text": "We will be closed for Christmas 2011."
+    }
+   ],
+   "why": "Looks as if the business may have closed."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "references": [
+  {
+   "name": "Linear",
+   "url": "https://linear.app",
+   "route": "web-text",
+   "seen": "2026-12-26",
+   "patterns": {
+    "structure": "One short declarative headline, two actions, then the product itself",
+    "motion": "Not seen, text only",
+    "proof": "Customer count under the product, quotes further down"
+   },
+   "take": "Few words on the first screen and the real thing straight after them",
+   "leave": "Prices kept on another page, and quotes in bulk"
+  },
+  {
+   "name": "The Piano Shop Bath, tuning page",
+   "url": "https://thepianoshopbath.co.uk/piano-services/piano-tuning/",
+   "route": "web-text",
+   "seen": "2026-12-26",
+   "patterns": {
+    "structure": "Introduction, what tuning includes, quote form, service list, technicians",
+    "motion": "Not seen, text only",
+    "proof": "Years trading and training, no customers"
+   },
+   "take": "Naming the pitch raise and pricing it",
+   "leave": "A quote form before the price, and no total for a neglected piano"
+  },
+  {
+   "name": "Miller's Music, tuning page",
+   "url": "https://millersmusic.co.uk/piano-tuning-i36",
+   "route": "web-text",
+   "seen": "2026-12-26",
+   "patterns": {
+    "structure": "Introduction and booking button, why it matters, services, people, area, questions",
+    "motion": "Not seen, text only",
+    "proof": "Experience and training of each tuner"
+   },
+   "take": "Booking is offered early and often, and the time a visit takes is stated",
+   "leave": "One price near the bottom, none for a pitch raise, and an area map you cannot check yourself against"
+  }
+ ],
+ "habit_to_break": "Tuners explain why tuning matters and leave a worried owner to ring for the cost. This page lets them hear the problem, measure their own piano and see the total first."
+}

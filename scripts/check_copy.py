@@ -4,6 +4,8 @@
   python3 check_copy.py page.html
   python3 check_copy.py page.html --profile landing-teardown/profile.json
 """
+import sys
+sys.dont_write_bytecode = True  # leave the skill folder as we found it
 import argparse
 import re
 from pathlib import Path
