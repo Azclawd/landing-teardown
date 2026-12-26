@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Filter grid</title>
+<!-- Lets a visitor narrow a set to people or projects like them. Use when: You have eight or more real items with honest categories. Set the six brand values in :root, replace the sample content, keep the behaviour. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#14202e;--text:#465364;--accent:#1f5fd0;--on-accent:#fff;--soft:#eef2f7;--line:#cfd8e3;--r:12px;--font:ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font:400 18px/1.55 var(--font);color:var(--text);background:#fff;padding:40px;min-height:100vh;display:grid;align-content:center}
+.c{width:100%;max-width:980px;margin:0 auto}h2,h3{color:var(--ink);letter-spacing:-.03em;line-height:1.1}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:22px}
+button{font:600 17px/1.1 var(--font);cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:grab}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.f{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.f button{border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;min-height:44px;padding:0 16px}.f [aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}.g article{background:var(--soft);border-radius:14px;padding:22px}::view-transition-group(*){animation-duration:.35s}@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+</style></head><body><div class="c">
+<h2>Find one like yours</h2><div class="f"></div><div class="g"></div><p class="vh" role="status" id="s"></p>
+</div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const I=[['Mill Lane','Home'],['Dock 4','Shop'],['The Elms','Home'],['Unit 9','Office'],['Quay House','Home'],['Corner Cafe','Shop'],['Annexe B','Office'],['North Barn','Home']],K=['All','Home','Shop','Office'],g=$('.g'),f=$('.f');g.innerHTML=I.map((x,i)=>`<article data-k="${x[1]}" style="view-transition-name:c${i}"><h3>${x[0]}</h3><p>${x[1]}, sample</p></article>`).join('');f.innerHTML=K.map((k,i)=>`<button aria-pressed="${!i}">${k}</button>`).join('');const B=[...f.children];B.forEach((b,i)=>b.onclick=()=>{const run=()=>{B.forEach(x=>x.setAttribute('aria-pressed',x===b));let n=0;[...g.children].forEach(c=>{const on=!i||c.dataset.k===K[i];c.hidden=!on;n+=on});$('#s').textContent=n+' shown'};document.startViewTransition&&!calm?document.startViewTransition(run):run()});
+</script></body></html>

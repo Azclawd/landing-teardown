@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Section-aware header</title>
+<!-- Keeps the visitor oriented and the main action in reach. Use when: The page is longer than four screens. Set the six brand values in :root, replace the sample content, keep the behaviour. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#14202e;--text:#465364;--accent:#1f5fd0;--on-accent:#fff;--soft:#eef2f7;--line:#cfd8e3;--r:12px;--font:ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font:400 18px/1.55 var(--font);color:var(--text);background:#fff;padding:40px;min-height:100vh;display:grid;align-content:center}
+.c{width:100%;max-width:980px;margin:0 auto}h2,h3{color:var(--ink);letter-spacing:-.03em;line-height:1.1}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:22px}
+button{font:600 17px/1.1 var(--font);cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:grab}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+body{display:block;padding:0}.c{max-width:none}header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:26px;padding:14px 24px;align-items:center}header a{color:var(--ink);text-decoration:none;padding:8px 0;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 3px no-repeat;transition:background-size .25s var(--ease)}header a[aria-current]{background-size:100% 3px}header .btn{margin-left:auto;padding:0 18px}section{min-height:80vh;padding:80px 24px}section:nth-of-type(even){background:var(--soft)}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="c">
+<header><a href="#one">One</a><a href="#two">Two</a><a href="#three">Three</a><button class="btn">Main action</button></header><section id="one"><h2>One</h2></section><section id="two"><h2>Two</h2></section><section id="three"><h2>Three</h2></section>
+</div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const A=$$('header a');const o=new IntersectionObserver(es=>es.forEach(e=>{const a=A.find(x=>x.hash==='#'+e.target.id);e.isIntersecting?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}),{rootMargin:'-45% 0px -50% 0px'});$$('section').forEach(s=>o.observe(s));
+</script></body></html>

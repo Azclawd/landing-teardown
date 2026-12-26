@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drag dial</title>
+<!-- Sets a direction or angle the way the real thing works. Use when: Direction, angle, time or rotation is the real input. Set the six brand values in :root, replace the sample content, keep the behaviour. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#14202e;--text:#465364;--accent:#1f5fd0;--on-accent:#fff;--soft:#eef2f7;--line:#cfd8e3;--r:12px;--font:ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font:400 18px/1.55 var(--font);color:var(--text);background:#fff;padding:40px;min-height:100vh;display:grid;align-content:center}
+.c{width:100%;max-width:980px;margin:0 auto}h2,h3{color:var(--ink);letter-spacing:-.03em;line-height:1.1}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:22px}
+button{font:600 17px/1.1 var(--font);cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:grab}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.d{width:min(300px,100%);overflow:clip;aspect-ratio:1;border-radius:50%;background:var(--soft);margin:22px auto;position:relative;touch-action:none;cursor:grab}.d:active{cursor:grabbing}.d i{position:absolute;inset:0;transform:rotate(var(--a,0deg))}.d i:after{content:"";position:absolute;left:50%;top:18px;width:26px;height:42%;margin-left:-13px;border-radius:13px;background:var(--accent)}.d b{position:absolute;inset:36%;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:24px}
+</style></head><body><div class="c">
+<h2>Turn it to match yours</h2><div class="d"><i></i><b id="o"></b></div><label for="r">Angle</label><input id="r" type="range" min="0" max="355" step="5" value="40">
+</div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const d=$('.d'),r=$('#r');let g=null;const draw=()=>{d.style.setProperty('--a',r.value+'deg');$('#o').textContent=r.value+'°'},ang=e=>{const b=d.getBoundingClientRect();return Math.atan2(e.clientY-b.top-b.height/2,e.clientX-b.left-b.width/2)*180/Math.PI};d.onpointerdown=e=>{g=ang(e)-r.value;d.setPointerCapture(e.pointerId)};d.onpointermove=e=>{if(g===null)return;r.value=((Math.round((ang(e)-g)/5)*5)%360+360)%360;draw()};d.onpointerup=d.onpointercancel=()=>g=null;r.oninput=draw;draw();
+</script></body></html>

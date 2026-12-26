@@ -1,0 +1,142 @@
+{
+ "reviewer": "separate-context",
+ "rounds": 1,
+ "note": "One new reviewer who used every control on desktop and phone. Repeats are grouped.",
+ "understood_as": "A Kent and Sussex installer of solar panels and batteries, with a house you can run and a price calculator. The main button opens a three-step survey booking.",
+ "would_leave_at": "The roof calculator, where turning the house did not change the price although the page said it would.",
+ "findings": [
+  {
+   "severity": "blocker",
+   "quote": "The price changes as you do",
+   "issue": "Untrue. Direction changes the output, not the price",
+   "status": "fixed",
+   "resolution": "Rewritten to say what each control changes"
+  },
+  {
+   "severity": "blocker",
+   "quote": "More than you use in a year.",
+   "issue": "Shown for 18 panels facing north, with no warning",
+   "status": "fixed",
+   "resolution": "The warning now depends on direction, however many panels are chosen, and says how much less each panel makes"
+  },
+  {
+   "severity": "blocker",
+   "quote": "Drag the sun.",
+   "issue": "On a phone the sun started behind the booking button",
+   "status": "fixed",
+   "resolution": "The sun's path is lower on phones, clear of the button at every hour"
+  },
+  {
+   "severity": "major",
+   "quote": "Add an 8 kWh battery",
+   "issue": "Adds £3,400 and never says what it does",
+   "status": "fixed",
+   "resolution": "Says what it does and does not do, and shows the price without it"
+  },
+  {
+   "severity": "major",
+   "quote": "guide price, fitted",
+   "issue": "Does not say what is included",
+   "status": "fixed",
+   "resolution": "Owner confirmed scaffold, inverter and VAT. Now stated"
+  },
+  {
+   "severity": "major",
+   "quote": "From the grid all day 0.0 kWh",
+   "issue": "Opens on the kindest day without saying so",
+   "status": "fixed",
+   "resolution": "Says it is one clear day. December stays one tap away"
+  },
+  {
+   "severity": "major",
+   "quote": "One roof in nine, we say no.",
+   "issue": "The Tonbridge home shows they still did one",
+   "status": "fixed",
+   "resolution": "Now says 'advise against', which is what happens"
+  },
+  {
+   "severity": "major",
+   "quote": "Friday 1 Jan",
+   "issue": "Offered New Year's Day",
+   "status": "fixed",
+   "resolution": "Skips the holidays, and asks for morning or afternoon"
+  },
+  {
+   "severity": "major",
+   "quote": "Where's the roof?",
+   "issue": "Accepted a London postcode",
+   "status": "fixed",
+   "resolution": "Checks the area and says so kindly"
+  },
+  {
+   "severity": "major",
+   "quote": "Request this survey",
+   "issue": "A booking or a request? Who calls?",
+   "status": "fixed",
+   "resolution": "Now 'Book', and says they ring once within a working day"
+  },
+  {
+   "severity": "major",
+   "quote": "Book a free roof survey",
+   "issue": "Is there a catch?",
+   "status": "fixed",
+   "resolution": "Owner confirmed who visits and that nobody signs that day. Now stated"
+  },
+  {
+   "severity": "major",
+   "quote": "Drag the sun. See a house run on it.",
+   "issue": "They searched for cost and nothing on the first screen leads there",
+   "status": "fixed",
+   "resolution": "'See prices' is now beside the main button at every size"
+  },
+  {
+   "severity": "minor",
+   "quote": "Six panels, with a tall oak behind",
+   "issue": "The figures barely showed the shade",
+   "status": "fixed",
+   "resolution": "Example readings corrected"
+  },
+  {
+   "severity": "minor",
+   "quote": "what you use",
+   "issue": "The marker never moved",
+   "status": "fixed",
+   "resolution": "It now moves with the usage setting"
+  },
+  {
+   "severity": "minor",
+   "quote": "Enter your name.",
+   "issue": "Showed one mistake at a time",
+   "status": "fixed",
+   "resolution": "Shows both"
+  },
+  {
+   "severity": "major",
+   "quote": "Sunnock Solar",
+   "issue": "No accreditation or insurance-backed guarantee mentioned",
+   "status": "open",
+   "resolution": "The owner needs to send certificates. It is first in the handover"
+  },
+  {
+   "severity": "major",
+   "quote": "How much will I save?",
+   "issue": "Wants a figure in pounds",
+   "status": "open",
+   "resolution": "Left out on purpose, because it depends on tariff and habits. It is now the first question, and open"
+  },
+  {
+   "severity": "major",
+   "quote": "Meter readings from homes we fitted",
+   "issue": "No photos of real roofs",
+   "status": "open",
+   "resolution": "Needs photos from the owner"
+  },
+  {
+   "severity": "minor",
+   "quote": "Everything is cartoon drawings",
+   "issue": "Would like to see a van and people",
+   "status": "open",
+   "resolution": "Needs photos from the owner"
+  }
+ ]
+}

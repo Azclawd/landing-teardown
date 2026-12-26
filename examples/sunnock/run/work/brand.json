@@ -1,0 +1,175 @@
+{
+  "source": "examples/sunnock/before/index.html",
+  "colours": [
+    {
+      "hex": "#9fc3e4",
+      "area": 0.974,
+      "text": 100,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#ffffff",
+      "area": 0.67,
+      "text": 226,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#444444",
+      "area": 0,
+      "text": 1150,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#f5faff",
+      "area": 0.244,
+      "text": 0,
+      "action": 0,
+      "gradient": 0
+    },
+    {
+      "hex": "#0b3c6f",
+      "area": 0.021,
+      "text": 139,
+      "action": 0,
+      "gradient": 0.054
+    },
+    {
+      "hex": "#9fd45f",
+      "area": 0,
+      "text": 0,
+      "action": 2,
+      "gradient": 0.002
+    },
+    {
+      "hex": "#5b9c1f",
+      "area": 0,
+      "text": 0,
+      "action": 2,
+      "gradient": 0.002
+    },
+    {
+      "hex": "#4a8715",
+      "area": 0,
+      "text": 0,
+      "action": 2,
+      "gradient": 0.002
+    },
+    {
+      "hex": "#6fb52c",
+      "area": 0,
+      "text": 0,
+      "action": 2,
+      "gradient": 0.002
+    },
+    {
+      "hex": "#5aa8e6",
+      "area": 0,
+      "text": 0,
+      "action": 0,
+      "gradient": 0.038
+    },
+    {
+      "hex": "#d3ebfc",
+      "area": 0,
+      "text": 0,
+      "action": 0,
+      "gradient": 0.038
+    },
+    {
+      "hex": "#7db84a",
+      "area": 0,
+      "text": 0,
+      "action": 0,
+      "gradient": 0.038
+    },
+    {
+      "hex": "#4e8a25",
+      "area": 0,
+      "text": 0,
+      "action": 0,
+      "gradient": 0.038
+    },
+    {
+      "hex": "#1f69ad",
+      "area": 0,
+      "text": 0,
+      "action": 0,
+      "gradient": 0.034
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Verdana",
+      "share": 0.9
+    },
+    {
+      "name": "Trebuchet MS",
+      "share": 0.09
+    },
+    {
+      "name": "monospace",
+      "share": 0.0
+    }
+  ],
+  "type_sizes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    17,
+    24,
+    32,
+    34
+  ],
+  "radii": [
+    9
+  ],
+  "logos": [
+    {
+      "kind": "svg",
+      "src": "",
+      "x": 254,
+      "y": 28,
+      "w": 90,
+      "h": 90,
+      "svg": "<svg style=\"position:absolute;left:14px;top:10px\" width=\"90\" height=\"90\" viewBox=\"-45 -45 90 90\"><g stroke=\"#f7a600\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M0-40V-30M0 40V30M-40 0H-30M40 0H30M-28-28l7 7M28-28l-7 7M-28 28l7-7M28 28l-7-7\"></path></g><circle r=\"22\" fill=\"#f7a600\"></circle><path d=\"M-22 6A22 22 0 0 0 22 6Z\" fill=\"#fff\"></path></svg>"
+    }
+  ],
+  "dated": [
+    "No phone layout: the viewport tag is missing",
+    "Scrolls sideways on a phone (968px wide at 390px)",
+    "Laid out with tables",
+    "3 bevelled or glossy bars and buttons",
+    "Text shadows on 6 elements",
+    "89% of the text is under 14px",
+    "Body text in a default system font of its era",
+    "10 exclamation marks",
+    "Says 'best viewed at' or shows a visitor counter",
+    "Copyright line says 2014",
+    "Nothing on the page responds to the visitor",
+    "Nothing moves"
+  ],
+  "raw": {
+    "viewport": false,
+    "layoutTables": 1,
+    "bevel": 3,
+    "tshadow": 6,
+    "small": 1525,
+    "centred": 100,
+    "year": 2014,
+    "exclaim": 10,
+    "oldTags": 0,
+    "webSafe": true,
+    "interactive": 0,
+    "animated": 0,
+    "ask": 6,
+    "bestViewed": true,
+    "widest": 968,
+    "moves": false,
+    "phone_width": 968
+  }
+}

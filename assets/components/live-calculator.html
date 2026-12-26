@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Live calculator</title>
+<!-- Answers "what would this mean for me?" with the visitor’s own numbers. Use when: Price, size, time or saving can be worked out from two to four inputs the visitor knows. Set the six brand values in :root, replace the sample content, keep the behaviour. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#14202e;--text:#465364;--accent:#1f5fd0;--on-accent:#fff;--soft:#eef2f7;--line:#cfd8e3;--r:12px;--font:ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font:400 18px/1.55 var(--font);color:var(--text);background:#fff;padding:40px;min-height:100vh;display:grid;align-content:center}
+.c{width:100%;max-width:980px;margin:0 auto}h2,h3{color:var(--ink);letter-spacing:-.03em;line-height:1.1}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:22px}
+button{font:600 17px/1.1 var(--font);cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:grab}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:26px}.l{display:flex;justify-content:space-between;color:var(--ink);font-weight:600}.f+.f{margin-top:12px}.out{background:var(--ink);color:#d5dde7;border-radius:18px;padding:30px}.out b{display:block;color:#fff;font-size:64px;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}@media(max-width:640px){.g{grid-template-columns:1fr}}
+</style></head><body><div class="c">
+<h2>What would yours cost?</h2><div class="g"><div><div class="f"><div class="l"><label for="a">Seats</label><output id="oa"></output></div><input id="a" type="range" min="1" max="60" value="12"></div><div class="f"><div class="l"><label for="b">Months</label><output id="ob"></output></div><input id="b" type="range" min="1" max="24" value="12"></div></div><div class="out" aria-live="polite"><b id="t"></b><p>in total, at a sample £8 a seat</p></div></div>
+</div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let shown=0,id;const fmt=n=>'£'+Math.round(n).toLocaleString('en-GB');function calc(){const s=+$('#a').value,m=+$('#b').value,to=s*m*8;$('#oa').textContent=s;$('#ob').textContent=m;cancelAnimationFrame(id);const from=shown,t0=performance.now();(function f(n){const p=calm?1:Math.min(1,(n-t0)/420);shown=from+(to-from)*(1-(1-p)**3);$('#t').textContent=fmt(shown);if(p<1)id=requestAnimationFrame(f)})(t0)}$$('input').forEach(e=>e.addEventListener('input',calc));calc();
+</script></body></html>

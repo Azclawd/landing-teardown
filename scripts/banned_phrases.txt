@@ -1,0 +1,48 @@
+# One phrase per line. A trailing * matches any ending. Lines starting with # are ignored.
+# These are phrases a visitor could read on any other company's page. Edit this list to suit your market.
+all-in-one
+all in one platform
+best-in-class
+bank-grade
+cutting-edge
+cutting edge
+deliver* value
+drive* growth
+effortless*
+elevate*
+empower*
+end-to-end
+enterprise-grade
+everything you need
+game-chang*
+game chang*
+get started
+harness the power
+in today's
+industry-leading
+innovative
+learn more
+leverage*
+lightning fast
+lightning-fast
+modern businesses
+next level
+next-gen*
+one-stop
+powerful features
+reimagin*
+revolution*
+robust
+seamless*
+state-of-the-art
+streamline*
+supercharge*
+take control of
+the future of
+tools you already love
+tools you love
+transform your
+turbocharge*
+unleash*
+unlock*
+world-class

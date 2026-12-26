@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sticky build</title>
+<!-- Explains a process by assembling one picture as the visitor scrolls. Use when: There are three to five real stages and the picture changes at each one. Set the six brand values in :root, replace the sample content, keep the behaviour. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#14202e;--text:#465364;--accent:#1f5fd0;--on-accent:#fff;--soft:#eef2f7;--line:#cfd8e3;--r:12px;--font:ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font:400 18px/1.55 var(--font);color:var(--text);background:#fff;padding:40px;min-height:100vh;display:grid;align-content:center}
+.c{width:100%;max-width:980px;margin:0 auto}h2,h3{color:var(--ink);letter-spacing:-.03em;line-height:1.1}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:22px}
+button{font:600 17px/1.1 var(--font);cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:grab}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+body{display:block}.g{display:grid;grid-template-columns:1fr 1fr;gap:56px}.s{min-height:70vh;display:grid;align-content:center;border-left:4px solid var(--line);padding-left:24px;transition:border-color .3s}.s.on{border-color:var(--accent)}.v{position:sticky;top:40px;height:min(70vh,460px);border-radius:20px;background:var(--soft);display:grid;place-items:center}.v rect{transition:transform .7s var(--ease),opacity .5s}@media(max-width:640px){.g{grid-template-columns:1fr;gap:0}.v{order:-1;top:0;height:42vh;z-index:1}}
+</style></head><body><div class="c">
+<h2>How it goes together</h2><div class="g"><div><section class="s"><h3>Frame</h3><p>The base goes down first.</p></section><section class="s"><h3>Shelves</h3><p>Then the parts that carry weight.</p></section><section class="s"><h3>Finish</h3><p>Then the part you see.</p></section></div><div class="v" aria-hidden="true"><svg viewBox="0 0 300 300" width="80%"><rect data-n="1" x="40" y="250" width="220" height="16" rx="4" fill="var(--ink)"/><rect data-n="1" x="40" y="40" width="14" height="214" rx="4" fill="var(--ink)"/><rect data-n="1" x="246" y="40" width="14" height="214" rx="4" fill="var(--ink)"/><rect data-n="2" x="54" y="180" width="192" height="12" fill="#8896a8"/><rect data-n="2" x="54" y="110" width="192" height="12" fill="#8896a8"/><rect data-n="3" x="70" y="126" width="60" height="54" rx="6" fill="var(--accent)"/><rect data-n="3" x="150" y="60" width="74" height="50" rx="6" fill="var(--accent)"/></svg></div></div>
+</div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const st=$$('.s'),parts=$$('.v rect');function at(n){st.forEach((e,i)=>e.classList.toggle('on',i===n-1));parts.forEach(p=>{const on=+p.dataset.n<=n;p.style.opacity=on?1:0;p.style.transform=on?'none':'translateY(-40px)'})}let cur=0;function mark(){let n=1;st.forEach((e,i)=>{if(e.getBoundingClientRect().top<innerHeight*.55)n=i+1});if(n!==cur)at(cur=n)}addEventListener('scroll',mark,{passive:true});mark();
+</script></body></html>

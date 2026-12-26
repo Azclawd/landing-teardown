@@ -1,0 +1,10 @@
+{"schema_version":1,"fictional":true,"updated":"2026-12-26",
+"product":{"name":"Kelpwatch","offer":"Texts you the evening before when tide, wind and water temperature match the limits you set for your swimming spot.","capabilities":["You choose one spot and set your own limits","Sends one text the evening before a matching day","Forecast data comes from public marine forecasts"]},
+"audience":{"who":"Year-round sea swimmers in Britain who check three different sites before deciding whether to go","language":["is it worth getting up for"]},
+"traffic":{"source":"Links in local swimming group chats","temperature":"warm","intent":"A friend said this saves checking the forecast"},
+"goal":{"action":"Join the waitlist","cta":"Join the waitlist","after_click":"Enter an email address and the name of your spot"},
+"pricing":{"price":"Free while in testing","terms":["Price after testing is not decided"]},
+"proof":{"numbers":[],"testimonials":[],"logos":[],"not_true":["thousands of swimmers"]},
+"alternatives":[{"name":"Checking tide and weather sites by hand","why_people_stay":"Free and familiar"}],
+"brand":{"constraints":"Name only","tone":"Friendly, plain"},
+"stack":"Plain HTML","taste":{"love":[],"hate":[]},"unknown":["baseline"]}

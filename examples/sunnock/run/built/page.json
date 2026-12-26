@@ -1,0 +1,215 @@
+{
+  "title": "Sunnock Solar: panels and batteries for homes in Kent and Sussex",
+  "dead_links": [],
+  "form_issues": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Drag the sun. See a house run on it."
+    },
+    {
+      "level": 2,
+      "text": "Now try it with your roof"
+    },
+    {
+      "level": 2,
+      "text": "Two days on your roof"
+    },
+    {
+      "level": 3,
+      "text": "Before we arrive"
+    },
+    {
+      "level": 3,
+      "text": "Day one, morning"
+    },
+    {
+      "level": 3,
+      "text": "Day one, afternoon"
+    },
+    {
+      "level": 3,
+      "text": "Day two"
+    },
+    {
+      "level": 2,
+      "text": "Three roofs, one full year"
+    },
+    {
+      "level": 2,
+      "text": "Fair questions"
+    },
+    {
+      "level": 2,
+      "text": "Book a free roof survey"
+    },
+    {
+      "level": 3,
+      "text": "That’s the demo"
+    }
+  ],
+  "actions": [
+    {
+      "label": "Book a free survey",
+      "href": "#survey",
+      "tag": "a"
+    },
+    {
+      "label": "Book a free survey",
+      "href": "#survey",
+      "tag": "a"
+    },
+    {
+      "label": "",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Check it with a free survey",
+      "href": "#survey",
+      "tag": "a"
+    },
+    {
+      "label": "Whitstable",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Lewes",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Tonbridge",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Next: pick a day",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Back",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Next: your details",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Back",
+      "href": "",
+      "tag": "button"
+    },
+    {
+      "label": "Book this survey",
+      "href": "",
+      "tag": "button"
+    }
+  ],
+  "fields": [
+    {
+      "type": "range",
+      "name": "",
+      "labelled": true
+    },
+    {
+      "type": "radio",
+      "name": "season",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "season",
+      "labelled": false
+    },
+    {
+      "type": "checkbox",
+      "name": "",
+      "labelled": true
+    },
+    {
+      "type": "range",
+      "name": "",
+      "labelled": true
+    },
+    {
+      "type": "range",
+      "name": "",
+      "labelled": true
+    },
+    {
+      "type": "range",
+      "name": "",
+      "labelled": true
+    },
+    {
+      "type": "checkbox",
+      "name": "",
+      "labelled": true
+    },
+    {
+      "type": "input",
+      "name": "postcode",
+      "labelled": true
+    },
+    {
+      "type": "radio",
+      "name": "day",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "day",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "day",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "day",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "day",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "day",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "part",
+      "labelled": false
+    },
+    {
+      "type": "radio",
+      "name": "part",
+      "labelled": false
+    },
+    {
+      "type": "input",
+      "name": "name",
+      "labelled": true
+    },
+    {
+      "type": "tel",
+      "name": "phone",
+      "labelled": true
+    }
+  ],
+  "images": [],
+  "text": "Skip to content\nSunnock Solar\nYour roofThe installReal homesQuestions\n01632 960 144\nBook a free survey\nDrag the sun. See a house run on it.\nWe fit solar panels and batteries to homes in Kent and Sussex. This is one clear day in an example house.\nBook a free surveySee prices\nAt 13:00 the battery is full, so the spare power goes to the grid.\nTime of day\nMidnight6amMidday6pmMidnight\n13:00\nRoof makes\n3.5 kW\nHouse uses\n0.7 kW\nBattery\n100%\nBought from the grid, whole day\n0.0 kWh\nMonth\nJune\nDecember\nBattery\nNow try it with your roof\nTurn the house to match yours and see what it would make. The guide price follows the number of panels. You shouldn’t have to phone us to find either out.\nDrag the house to turn it\nYour roof faces\nsouth\nPanels\n10\nElectricity you use in a year\n3,200 kWh\nIt’s on your yearly bill summary.\nAdd an 8 kWh battery\nIt moves daytime power to the evening. It doesn’t make any more.\n4,128kWh a year from your roof\nwhat you use\nMore than you use in a year.\n£9,500guide price, fitted. £6,100 without the battery\nCheck it with a free survey\nAn estimate from our surveyors’ planning figures. Shade and a steep or shallow roof can lower it a lot. The price includes scaffold, inverter and VAT. Making more than you use doesn’t mean a zero bill: summer makes extra, winter runs short.\nTwo days on your roof\nBefore we arrive\nA surveyor measures the roof, checks the loft and tells you if it isn’t worth doing. We advise against about one roof in nine.\nDay one, morning\nScaffold goes up and the rails go on. You’ll hear drilling until about lunch.\nDay one, afternoon\nThe panels go up one at a time and clip to the rails.\nDay two\nWe fit the battery and inverter, switch over, and show you the app. Your power is off for about two hours.\nThree roofs, one full year\nMeter readings from homes we fitted, shared with the owners’ permission. Not every roof is a good one.\nWhitstable\nLewes\nTonbridge\n102J\n171F\n318M\n452A\n548M\n561J\n556J\n487A\n365S\n241O\n126N\n83D\n4,010kWh made in 2025\nTen panels facing south, on a 1930s semi.\nDecember made 83 kWh. June made 561.\n“The survey talked me out of the bigger system. I’ve told everyone about that.”\nJoan Pettifer, Whitstable\n214 homes fitted in Kent and Sussex since 2019.\nFair questions\nHow much will I save?\nWe won’t guess on a website. It depends on your tariff, when you’re home and what you’re paid for exports. The survey gives you a written figure with the working shown.\nDo panels work at night?\nNo. They need daylight. A battery stores what you didn’t use during the day, which is what runs the house in the evening. In December there often isn’t much to store.\nWhat’s guaranteed, and for how long?\nThe panels for 25 years, the battery and inverter for 10, and our workmanship for 5.\nWhat if my roof isn’t suitable?\nWe’ll tell you at the survey, and there’s nothing to pay. We advise against about one roof in nine.\nBook a free roof survey\nIt takes about an hour. You’ll get a drawing of your roof, a written estimate and a price that’s fixed for 30 days. Dilys Marchant or one of her two surveyors comes round, and nobody asks you to sign that day.\nWhere’s the roof?\nPostcode\nNext: pick a day\nWhich day suits you?\nMonday4 Jan\nTuesday5 Jan\nWednesday6 Jan\nThursday7 Jan\nFriday8 Jan\nMonday11 Jan\nMorning\nAfternoon\nBack\nNext: your details\nWho should we ask for?\nWe ring within one working day to confirm. That’s the only call you’ll get.\nName\nPhone, only used about this visit\nBack\nBook this survey\nThat’s the demo\nSunnock Solar, Faversham. Fictional company, made for a demonstration.01632 960 144",
+  "hidden_text": [],
+  "source": "examples/sunnock/run/site/index.html",
+  "unchecked": []
+}

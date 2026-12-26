@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- FICTIONAL. Sunnock Solar is an invented company. Rebuilt with the landing-teardown skill. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunnock Solar: panels and batteries for homes in Kent and Sussex</title>
+<meta name="description" content="Drag the sun across the sky and watch a house run on it. Solar panels and home batteries fitted in Kent and Sussex. Free roof survey, prices shown.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="Sunnock Solar, home">
+    <svg viewBox="-45 -45 90 90" width="40" height="40" aria-hidden="true"><g stroke="#ffb21a" stroke-width="5.5" stroke-linecap="round"><path d="M0-40V-31M0 40V31M-40 0H-31M40 0H31M-28-28l6 6M28-28l-6 6M-28 28l6-6M28 28l-6-6"/></g><circle r="22" fill="#ffb21a"/><path d="M-22 5A22.5 22.5 0 0 0 22 5Z" fill="#fff"/></svg>
+    <span>Sunnock Solar</span></a>
+  <nav aria-label="Main"><a href="#roof">Your roof</a><a href="#install">The install</a><a href="#homes">Real homes</a><a href="#questions">Questions</a></nav>
+  <a class="tel" href="tel:+441632960144">01632 960 144</a>
+  <a class="btn small" href="#survey" data-claim="C9">Book a free survey</a>
+</header>
+<main id="main">
+
+<section class="hero" data-upgrade="U1" aria-labelledby="h1">
+  <div class="sky" aria-hidden="true"><i class="stars"></i></div>
+  <svg class="scene" id="scene" aria-hidden="true"></svg>
+  <div class="hero-in">
+    <div class="pitch">
+      <h1 id="h1">Drag the sun. See a house run on it.</h1>
+      <p data-claim="C7 C18">We fit solar panels and batteries to homes in Kent and Sussex. This is one clear day in an example house.</p>
+      <div class="acts"><a class="btn" href="#survey" data-claim="C9">Book a free survey</a><a class="link" href="#roof">See prices</a></div>
+    </div>
+  </div>
+  <div class="deck" id="deck" data-upgrade="U2" data-claim="C18" data-ui="example house">
+    <p class="say" id="say" role="status" aria-live="off">At 13:00 the roof runs the house and fills the battery.</p>
+    <div class="dayrow">
+      <button class="play" id="play" type="button" aria-label="Play the day"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path id="playicon" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button>
+      <div class="track"><label class="vh" for="time">Time of day</label><input id="time" type="range" min="0" max="1439" step="5" value="780"><div class="ticks" aria-hidden="true"><span>Midnight</span><span>6am</span><span>Midday</span><span>6pm</span><span>Midnight</span></div></div>
+      <output class="clock" id="clock" for="time">13:00</output>
+    </div>
+    <dl class="nums">
+      <div><dt>Roof makes</dt><dd><b id="n-pv">3.2</b> kW</dd></div>
+      <div><dt>House uses</dt><dd><b id="n-load">0.4</b> kW</dd></div>
+      <div><dt>Battery</dt><dd><b id="n-bat">64%</b></dd></div>
+      <div><dt>Bought from the grid, whole day</dt><dd><b id="n-grid">0.0</b> kWh</dd></div>
+    </dl>
+    <div class="switches">
+      <fieldset class="seg"><legend class="vh">Month</legend><label><input type="radio" name="season" value="jun" checked><span>June</span></label><label><input type="radio" name="season" value="dec"><span>December</span></label></fieldset>
+      <label class="tog"><input type="checkbox" id="hasbat" checked role="switch"><i></i><span>Battery</span></label>
+    </div>
+  </div>
+</section>
+
+<section class="roof" id="roof" data-upgrade="U3" aria-labelledby="h-roof">
+  <div class="wrap">
+    <div class="head"><h2 id="h-roof">Now try it with your roof</h2><p data-claim="C10">Turn the house to match yours and see what it would make. The guide price follows the number of panels. You shouldn’t have to phone us to find either out.</p></div>
+    <div class="calc" data-claim="C10 C11" data-ui="calculator">
+      <div class="dial" id="dial"><svg viewBox="-200 -200 400 400" aria-hidden="true">
+        <circle r="186" fill="#dcebf7"/><path id="sunpath" d="M-158 62A170 170 0 0 0 158 62" fill="none" stroke="#ffb21a" stroke-width="16" stroke-linecap="round" opacity=".95"/>
+        <g class="pts"><text y="-146">N</text><text x="152" y="9">E</text><text y="150">S</text><text x="-152" y="9">W</text></g>
+        <g id="plan"><path d="M-66 -52H66V52H-66Z" fill="#0b1f3a" opacity=".16" transform="translate(7,10)"/><path d="M-66-52H66V0H-66Z" fill="#8d4a35"/><path d="M-66 0H66V52H-66Z" fill="#b86244"/><path d="M-66 0H66" stroke="#f0c4ae" stroke-width="3"/><rect x="30" y="-24" width="18" height="16" fill="#6d3626"/><g id="planpanels"></g><path d="M0 62V92M-11 81L0 93L11 81" fill="none" stroke="#0b1f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg><p class="hint">Drag the house to turn it</p></div>
+      <div class="ctl">
+        <div class="field"><div class="lab"><label for="face">Your roof faces</label><output id="o-face">south</output></div><input id="face" type="range" min="0" max="355" step="5" value="180"></div>
+        <div class="field"><div class="lab"><label for="panels">Panels</label><output id="o-panels">10</output></div><input id="panels" type="range" min="6" max="18" step="1" value="10"></div>
+        <div class="field"><div class="lab"><label for="use">Electricity you use in a year</label><output id="o-use">3,200 kWh</output></div><input id="use" type="range" min="1200" max="9000" step="100" value="3200"><p class="hint left">It’s on your yearly bill summary.</p></div>
+        <label class="tog dark"><input type="checkbox" id="wantbat" checked role="switch"><i></i><span>Add an 8 kWh battery</span></label><p class="hint left">It moves daytime power to the evening. It doesn’t make any more.</p>
+      </div>
+      <div class="ans" aria-live="polite">
+        <p class="big"><b id="r-made">4,128</b><span>kWh a year from your roof</span></p>
+        <div class="bar" aria-hidden="true"><i id="r-bar"></i><em id="r-use">what you use</em></div>
+        <p class="verdict" id="r-say">More than you use in a year.</p>
+        <p class="cost"><b id="r-cost">£9,500</b><span id="r-split">guide price, fitted</span></p>
+        <a class="btn" href="#survey" id="r-go">Check it with a free survey</a>
+      </div>
+    </div>
+    <p class="fine" data-claim="C11">An estimate from our surveyors’ planning figures. Shade and a steep or shallow roof can lower it a lot. The price includes scaffold, inverter and VAT. Making more than you use doesn’t mean a zero bill: summer makes extra, winter runs short.</p>
+  </div>
+</section>
+
+<section class="install" id="install" data-upgrade="U4" aria-labelledby="h-inst">
+  <div class="wrap grid">
+    <div class="steps">
+      <h2 id="h-inst" data-claim="C12">Two days on your roof</h2>
+      <article class="step" data-step="1"><h3>Before we arrive</h3><p data-claim="C9 C13">A surveyor measures the roof, checks the loft and tells you if it isn’t worth doing. We advise against about one roof in nine.</p></article>
+      <article class="step" data-step="2"><h3>Day one, morning</h3><p>Scaffold goes up and the rails go on. You’ll hear drilling until about lunch.</p></article>
+      <article class="step" data-step="3"><h3>Day one, afternoon</h3><p>The panels go up one at a time and clip to the rails.</p></article>
+      <article class="step" data-step="4"><h3>Day two</h3><p data-claim="C12">We fit the battery and inverter, switch over, and show you the app. Your power is off for about two hours.</p></article>
+    </div>
+    <div class="stage" aria-hidden="true"><svg id="build"></svg></div>
+  </div>
+</section>
+
+<section class="homes" id="homes" data-upgrade="U5" aria-labelledby="h-homes">
+  <div class="wrap">
+    <div class="head"><h2 id="h-homes">Three roofs, one full year</h2><p data-claim="C14">Meter readings from homes we fitted, shared with the owners’ permission. Not every roof is a good one.</p></div>
+    <div class="tabs" role="tablist" aria-label="Homes"><button role="tab" id="t0" aria-controls="job" aria-selected="true">Whitstable</button><button role="tab" id="t1" aria-controls="job" aria-selected="false" tabindex="-1">Lewes</button><button role="tab" id="t2" aria-controls="job" aria-selected="false" tabindex="-1">Tonbridge</button></div>
+    <div class="job" data-claim="C14" id="job" role="tabpanel" aria-labelledby="t0" tabindex="0">
+      <div class="chart" id="chart" role="img" aria-label="Monthly electricity made"></div>
+      <div class="facts"><p class="big"><b id="j-made">4,010</b><span>kWh made in 2025</span></p><p id="j-text">Ten panels facing south, on a 1930s semi.</p><p id="j-note" class="note"></p></div>
+    </div>
+    <blockquote data-claim="C15"><p>“The survey talked me out of the bigger system. I’ve told everyone about that.”</p><footer>Joan Pettifer, Whitstable</footer></blockquote>
+    <p class="count" data-claim="C16">214 homes fitted in Kent and Sussex since 2019.</p>
+  </div>
+</section>
+
+<section class="faq" id="questions" data-upgrade="U6" aria-labelledby="h-faq">
+  <div class="wrap grid">
+    <h2 id="h-faq">Fair questions</h2>
+    <div>
+      <details open><summary>How much will I save?</summary><p data-claim="C9">We won’t guess on a website. It depends on your tariff, when you’re home and what you’re paid for exports. The survey gives you a written figure with the working shown.</p></details>
+      <details><summary>Do panels work at night?</summary><p>No. They need daylight. A battery stores what you didn’t use during the day, which is what runs the house in the evening. In December there often isn’t much to store.</p></details>
+      <details><summary>What’s guaranteed, and for how long?</summary><p data-claim="C17">The panels for 25 years, the battery and inverter for 10, and our workmanship for 5.</p></details>
+      <details><summary>What if my roof isn’t suitable?</summary><p data-claim="C9 C13">We’ll tell you at the survey, and there’s nothing to pay. We advise against about one roof in nine.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="survey" id="survey" data-upgrade="U7" aria-labelledby="h-sur">
+  <div class="wrap grid">
+    <div><h2 id="h-sur" data-claim="C9">Book a free roof survey</h2><p data-claim="C9">It takes about an hour. You’ll get a drawing of your roof, a written estimate and a price that’s fixed for 30 days. Dilys Marchant or one of her two surveyors comes round, and nobody asks you to sign that day.</p><p class="carry" id="carry" data-ui="visitor's own settings"></p></div>
+    <form id="form" data-ui="form" action="#survey" method="post" novalidate>
+      <ol class="prog" aria-hidden="true"><li class="on"></li><li></li><li></li></ol>
+      <fieldset class="pane"><legend>Where’s the roof?</legend><label for="pc">Postcode</label><input id="pc" name="postcode" autocomplete="postal-code" required placeholder="CT5 1AB"><p class="err" id="e-pc"></p><button class="btn next" type="button">Next: pick a day</button></fieldset>
+      <fieldset class="pane"><legend>Which day suits you?</legend><div class="days" id="days"></div><div class="days half"><label><input type="radio" name="part" value="morning" checked><span>Morning</span></label><label><input type="radio" name="part" value="afternoon"><span>Afternoon</span></label></div><p class="err" id="e-day"></p><div class="two"><button class="back" type="button">Back</button><button class="btn next" type="button">Next: your details</button></div></fieldset>
+      <fieldset class="pane"><legend>Who should we ask for?</legend><p class="how">We ring within one working day to confirm. That’s the only call you’ll get.</p><label for="nm">Name</label><input id="nm" name="name" autocomplete="name" required><p class="err" id="e-nm"></p><label for="ph">Phone, only used about this visit</label><input id="ph" name="phone" type="tel" autocomplete="tel" required><p class="err" id="e-ph"></p><div class="two"><button class="back" type="button">Back</button><button class="btn" type="submit">Book this survey</button></div></fieldset>
+      <div class="done" id="done" tabindex="-1" hidden><h3>That’s the demo</h3><p id="donep"></p></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>Sunnock Solar, Faversham. Fictional company, made for a demonstration.</span><a href="tel:+441632960144">01632 960 144</a></div></footer>
+<script src="scene.js"></script><script src="page.js"></script>
+</body></html>

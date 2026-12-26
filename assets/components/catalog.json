@@ -1,0 +1,148 @@
+{
+  "components": [
+    {
+      "id": "state-scrubber",
+      "name": "State scrubber",
+      "kind": "interaction",
+      "job": "Lets a visitor drag through time or a scale and watch the product respond.",
+      "use_when": "The product changes something over a day, a month, a volume or a distance.",
+      "avoid_when": "The states are all the same, or you would have to invent the numbers.",
+      "motion": "Bars and sentence follow the handle directly. Nothing plays by itself.",
+      "react": "shadcn/ui Slider, with state driving the scene",
+      "file": "state-scrubber.html",
+      "bytes": 910
+    },
+    {
+      "id": "live-calculator",
+      "name": "Live calculator",
+      "kind": "interaction",
+      "job": "Answers \"what would this mean for me?\" with the visitor’s own numbers.",
+      "use_when": "Price, size, time or saving can be worked out from two to four inputs the visitor knows.",
+      "avoid_when": "The formula rests on figures nobody can back up.",
+      "motion": "The result counts to its new value in under half a second.",
+      "react": "shadcn/ui Slider and Switch, Magic UI Number Ticker",
+      "file": "live-calculator.html",
+      "bytes": 903
+    },
+    {
+      "id": "sticky-build",
+      "name": "Sticky build",
+      "kind": "motion",
+      "job": "Explains a process by assembling one picture as the visitor scrolls.",
+      "use_when": "There are three to five real stages and the picture changes at each one.",
+      "avoid_when": "The steps are only text. A numbered list is quicker.",
+      "motion": "One change per step, 500 to 700ms, driven by scroll position. Scrolling is never hijacked.",
+      "react": "Aceternity Sticky Scroll Reveal, or Motion useScroll",
+      "file": "sticky-build.html",
+      "bytes": 928
+    },
+    {
+      "id": "morph-tabs",
+      "name": "Morphing tabs",
+      "kind": "component",
+      "job": "Compares a few real cases in one place by changing the same chart.",
+      "use_when": "You have two to four true examples with the same measurements.",
+      "avoid_when": "There is only one case, or the cases use different units.",
+      "motion": "Bars move to the new values in 600ms, so the difference is what the eye follows.",
+      "react": "shadcn/ui Tabs with a chart",
+      "file": "morph-tabs.html",
+      "bytes": 1234
+    },
+    {
+      "id": "compare-slider",
+      "name": "Compare slider",
+      "kind": "interaction",
+      "job": "Shows before and after in the same frame, under the visitor’s control.",
+      "use_when": "The result is visual: a redesign, a repair, a clean, an edit.",
+      "avoid_when": "The difference is a number or a feeling. Say it instead.",
+      "motion": "Follows the handle. A small nudge on first view, once, to show it moves.",
+      "react": "Aceternity Compare",
+      "file": "compare-slider.html",
+      "bytes": 1287
+    },
+    {
+      "id": "guided-form",
+      "name": "Guided form",
+      "kind": "component",
+      "job": "Turns one long form into short steps, so starting is easy.",
+      "use_when": "You need four or more answers and some depend on others.",
+      "avoid_when": "You only need an email address. Use one field.",
+      "motion": "Each step slides in 18px over 350ms. The progress bar fills.",
+      "react": "shadcn/ui Form with Motion AnimatePresence",
+      "file": "guided-form.html",
+      "bytes": 1545
+    },
+    {
+      "id": "smooth-accordion",
+      "name": "Smooth accordion",
+      "kind": "component",
+      "job": "Answers questions without a wall of text, and works with no JavaScript.",
+      "use_when": "Some visitors have a question and most do not.",
+      "avoid_when": "Everyone needs the answer. Put it on the page.",
+      "motion": "Opens to its real height in 350ms where the browser supports it, instantly elsewhere.",
+      "react": "shadcn/ui Accordion",
+      "file": "smooth-accordion.html",
+      "bytes": 799
+    },
+    {
+      "id": "drag-dial",
+      "name": "Drag dial",
+      "kind": "interaction",
+      "job": "Sets a direction or angle the way the real thing works.",
+      "use_when": "Direction, angle, time or rotation is the real input.",
+      "avoid_when": "The value is an ordinary number. Use a slider.",
+      "motion": "Turns with the pointer. The slider beneath does the same job by keyboard.",
+      "react": "Motion drag with a shadcn/ui Slider as the accessible control",
+      "file": "drag-dial.html",
+      "bytes": 998
+    },
+    {
+      "id": "product-playback",
+      "name": "Product playback",
+      "kind": "motion",
+      "job": "Plays a short, scripted run of the product with real controls.",
+      "use_when": "The value is in a sequence: something arrives, is handled, and is done.",
+      "avoid_when": "You have a real recording. Use that.",
+      "motion": "Four steps over about five seconds, once, when first seen. Play again and pause are always there.",
+      "react": "Magic UI Animated List inside Safari",
+      "file": "product-playback.html",
+      "bytes": 1167
+    },
+    {
+      "id": "filter-grid",
+      "name": "Filter grid",
+      "kind": "interaction",
+      "job": "Lets a visitor narrow a set to people or projects like them.",
+      "use_when": "You have eight or more real items with honest categories.",
+      "avoid_when": "There are fewer than eight. Show them all.",
+      "motion": "Cards glide to their new places using View Transitions, or swap at once without it.",
+      "react": "Motion layout animations",
+      "file": "filter-grid.html",
+      "bytes": 1375
+    },
+    {
+      "id": "section-nav",
+      "name": "Section-aware header",
+      "kind": "motion",
+      "job": "Keeps the visitor oriented and the main action in reach.",
+      "use_when": "The page is longer than four screens.",
+      "avoid_when": "The page is short, or has no navigation.",
+      "motion": "The underline slides to the current section in 250ms.",
+      "react": "Aceternity Resizable Navbar",
+      "file": "section-nav.html",
+      "bytes": 930
+    },
+    {
+      "id": "safe-reveal",
+      "name": "Safe reveal",
+      "kind": "motion",
+      "job": "Lets sections arrive as they are reached, without ever hiding content.",
+      "use_when": "Below the first screen, on blocks that benefit from being noticed one at a time.",
+      "avoid_when": "On the first screen, on every element, or on text people are already reading.",
+      "motion": "Up 24px and in, 600ms, once. Off without JavaScript and with reduced motion.",
+      "react": "Magic UI Blur Fade, or Motion whileInView",
+      "file": "safe-reveal.html",
+      "bytes": 668
+    }
+  ]
+}

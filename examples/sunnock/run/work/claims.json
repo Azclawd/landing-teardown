@@ -1,0 +1,177 @@
+{
+ "profile_used": "owner's records, warranty documents, surveyors' planning sheet",
+ "claims": [
+  {
+   "id": "C1",
+   "on_old_site": "The UK's No.1 solar installer!!",
+   "question": "By what measure, and who says so?",
+   "text": "No.1 installer",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "No source. 214 homes fitted.",
+   "action": "Replaced with the real count"
+  },
+  {
+   "id": "C2",
+   "on_old_site": "Over 5,000 happy customers!",
+   "question": "Your job records should settle this.",
+   "text": "5,000 customers",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "Job records show 214 homes since 2019.",
+   "action": "Now says 214"
+  },
+  {
+   "id": "C3",
+   "on_old_site": "Save up to 90% on your electricity bills!",
+   "question": "Is there a customer whose bills show it?",
+   "text": "Save 90%",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "No bill supports it, and it depends on tariff and habits.",
+   "action": "Now says you can't tell from a website"
+  },
+  {
+   "id": "C4",
+   "on_old_site": "Lowest prices guaranteed",
+   "question": "Would you match any quote?",
+   "text": "Lowest prices",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "No price-match policy exists.",
+   "action": "Replaced with the actual guide price"
+  },
+  {
+   "id": "C5",
+   "on_old_site": "25 year guarantee on everything",
+   "question": "What do the warranty documents say?",
+   "text": "25 years on everything",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "Panels 25 years, battery and inverter 10, workmanship 5.",
+   "action": "Now lists all three"
+  },
+  {
+   "id": "C6",
+   "on_old_site": "Our panels generate FREE electricity all year round, even at night",
+   "question": "Panels need daylight. Did you mean the battery?",
+   "text": "Panels work at night",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "Panels need daylight. A battery stores the surplus.",
+   "action": "Now has a plain No in the questions"
+  },
+  {
+   "id": "C7",
+   "on_old_site": "We cover all areas of Kent and Sussex",
+   "question": "Still true?",
+   "text": "Fits solar panels and batteries to homes in Kent and Sussex",
+   "status": "supported",
+   "evidence": [
+    "product.offer"
+   ],
+   "reason": "Confirmed.",
+   "action": "Kept"
+  },
+  {
+   "id": "C8",
+   "on_old_site": "Great service, would recommend!! Mr. T, Kent",
+   "question": "Who is this, and may we use their name?",
+   "text": "Mr T quote",
+   "status": "rejected",
+   "evidence": [],
+   "reason": "Nobody can trace it.",
+   "action": "Replaced with a named customer"
+  },
+  {
+   "id": "C9",
+   "text": "Free survey, about an hour, with a drawing, a written estimate and a price fixed for 30 days",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[0]",
+    "pricing.terms",
+    "product.capabilities[4]",
+    "product.capabilities[5]"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Guide price is £3,200 plus £290 a panel, plus £3,400 for the 8 kWh battery. Includes scaffold, inverter and VAT",
+   "status": "supported",
+   "evidence": [
+    "pricing.price",
+    "pricing.terms"
+   ],
+   "derivation": "10 panels with a battery: 3,200 + 10 x 290 + 3,400 = 9,500"
+  },
+  {
+   "id": "C11",
+   "text": "Yearly output from the planning yields",
+   "status": "supported",
+   "evidence": [
+    "proof.numbers[1]"
+   ],
+   "derivation": "10 panels facing south: 10 x 0.43 x 960 = 4,128 kWh"
+  },
+  {
+   "id": "C12",
+   "text": "Two days to install, power off about two hours",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[1]",
+    "product.capabilities[2]"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Advises against about one roof in nine",
+   "status": "supported",
+   "evidence": [
+    "product.capabilities[3]"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Three homes, monthly readings for 2025",
+   "status": "supported",
+   "evidence": [
+    "proof.numbers[2]",
+    "proof.numbers[3]",
+    "proof.numbers[4]"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Joan Pettifer's quote",
+   "status": "supported",
+   "evidence": [
+    "proof.testimonials[0]"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "214 homes fitted in Kent and Sussex since 2019",
+   "status": "supported",
+   "evidence": [
+    "proof.numbers[0]",
+    "product.offer"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "Panels 25 years, battery and inverter 10, workmanship 5",
+   "status": "supported",
+   "evidence": [
+    "proof.numbers[5]"
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "The hero is an example house on one day",
+   "status": "supported",
+   "evidence": [
+    "example_model"
+   ]
+  }
+ ]
+}

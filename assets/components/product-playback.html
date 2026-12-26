@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product playback</title>
+<!-- Plays a short, scripted run of the product with real controls. Use when: The value is in a sequence: something arrives, is handled, and is done. Set the six brand values in :root, replace the sample content, keep the behaviour. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#14202e;--text:#465364;--accent:#1f5fd0;--on-accent:#fff;--soft:#eef2f7;--line:#cfd8e3;--r:12px;--font:ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font:400 18px/1.55 var(--font);color:var(--text);background:#fff;padding:40px;min-height:100vh;display:grid;align-content:center}
+.c{width:100%;max-width:980px;margin:0 auto}h2,h3{color:var(--ink);letter-spacing:-.03em;line-height:1.1}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:22px}
+button{font:600 17px/1.1 var(--font);cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:grab}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.app{border:2px solid var(--line);border-radius:18px;overflow:hidden;margin-top:22px}.bar{display:flex;justify-content:space-between;align-items:center;background:var(--soft);padding:10px 16px}.app li{list-style:none;padding:18px 20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--ink);font-weight:600;transition:opacity .45s,transform .45s var(--ease)}.js .app li{opacity:0;transform:translateY(12px)}.js .app li.on{opacity:1;transform:none}.app em{font-style:normal;color:#1b6e43}.bar button{border:0;background:var(--ink);color:#fff;border-radius:8px;min-height:40px;padding:0 14px}
+</style></head><body><div class="c">
+<h2>Watch one go through</h2><div class="app"><div class="bar"><span>Sample data</span><button id="b">Pause</button></div><ul><li>Order arrives <em>10:02</em></li><li>Stock is checked <em>10:02</em></li><li>Label prints <em>10:03</em></li><li>Customer is told <em>10:03</em></li></ul></div>
+</div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+document.documentElement.classList.add('js');const L=$$('li'),b=$('#b');let n=0,t;const lab=()=>b.textContent=n>=L.length?'Play again':t?'Pause':'Play';function tick(){L[n++].classList.add('on');t=n<L.length?setTimeout(tick,1200):0;lab()}b.onclick=()=>{if(t){clearTimeout(t);t=0}else{if(n>=L.length){n=0;L.forEach(e=>e.classList.remove('on'))}tick()}lab()};if(calm){L.forEach(e=>e.classList.add('on'));n=L.length;lab()}else new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();tick()}},{threshold:.4}).observe($('.app'));
+</script></body></html>

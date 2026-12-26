@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Safe reveal</title>
+<!-- Lets sections arrive as they are reached, without ever hiding content. Use when: Below the first screen, on blocks that benefit from being noticed one at a time. Set the six brand values in :root, replace the sample content, keep the behaviour. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#14202e;--text:#465364;--accent:#1f5fd0;--on-accent:#fff;--soft:#eef2f7;--line:#cfd8e3;--r:12px;--font:ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+body{font:400 18px/1.55 var(--font);color:var(--text);background:#fff;padding:40px;min-height:100vh;display:grid;align-content:center}
+.c{width:100%;max-width:980px;margin:0 auto}h2,h3{color:var(--ink);letter-spacing:-.03em;line-height:1.1}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:22px}
+button{font:600 17px/1.1 var(--font);cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:var(--r);background:var(--accent);color:var(--on-accent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent);cursor:grab}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+body{display:block}.k{min-height:46vh;border-radius:18px;background:var(--soft);padding:40px;margin:24px 0}@media(prefers-reduced-motion:no-preference){.rise{opacity:0;transform:translateY(24px)}.rise.seen{opacity:1;transform:none;transition:opacity .6s var(--ease),transform .6s var(--ease)}}
+</style></head><body><div class="c">
+<h2>Scroll down</h2><div class="k"><h3>First</h3></div><div class="k"><h3>Second</h3></div><div class="k"><h3>Third</h3></div><div class="k"><h3>Fourth</h3></div>
+</div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// The class is added by script, and only to blocks below the fold, so nothing is ever stuck invisible.
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});$$('.k').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('rise');io.observe(e)}});
+</script></body></html>

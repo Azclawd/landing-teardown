@@ -1,0 +1,10 @@
+{"schema_version":1,"fictional":true,"updated":"2026-12-26",
+"product":{"name":"Mothbridge","offer":"Clothes moth traps that show you whether you have moths, with a leaflet on what to do next.","capabilities":["Attracts male webbing clothes moths","Does not catch larvae","Contains no insecticide","Lasts three months once opened","Packed the week you order","Every pack has a four-page treatment leaflet"]},
+"audience":{"who":"People in the UK who found one moth and are worried about their jumpers","language":["is it one moth or an infestation"]},
+"traffic":{"source":"Google Search","temperature":"cold","intent":"Work out whether they have a clothes moth problem","query":"how to tell if you have clothes moths"},
+"goal":{"action":"Order a pack of four","cta":"Order 4 traps for £18","after_click":"Checkout with address and card"},
+"pricing":{"price":"£18 for 4 traps","terms":["Free UK delivery","Return unopened traps within 60 days for a refund","Posted from Leeds the next working day"]},
+"proof":{"numbers":[{"claim":"1,140 households ordered last year","source":"Shop orders, 2025"},{"claim":"Made in Leeds since 2021","source":"Company records"}],"testimonials":[{"quote":"Caught three in the first week, in the wardrobe I was sure was fine.","name":"Ines Marlowe","role":"Verified buyer","company":"Sheffield","permission":true}],"logos":[],"not_true":[]},
+"alternatives":[{"name":"Supermarket traps","why_people_stay":"Cheaper and on the shelf"},{"name":"Cedar balls","why_people_stay":"Traditional"}],
+"brand":{"constraints":"Keep everything","tone":"Dry, helpful"},
+"stack":"Shopify","baseline":{"conversion_rate":0.047,"monthly_visitors":9000},"taste":{"love":[],"hate":[]},"unknown":[]}

@@ -1,0 +1,14 @@
+{"mode":"full","five_second":{"understood":"A small solar company from about 2014. Lots of claims, a phone number and a form.","must_understand":"They fit solar panels and batteries near me, it works here, and I can find out what mine would cost.","gap":"It tells wary people to trust it, when they came to find out whether solar works on a house like theirs."},
+"dimensions":[
+{"id":"message_match","score":3,"evidence":[{"type":"quote","text":"Solar Panels - The Smart Choice For Your Home!"},{"type":"observation","text":"The search is 'solar panels kent cost'. Kent appears halfway down and cost never does."}],"why":"The question they typed goes unanswered."},
+{"id":"headline_specificity","score":2,"evidence":[{"type":"quote","text":"The Smart Choice For Your Home!"}],"why":"True of a boiler or a burglar alarm."},
+{"id":"hierarchy","score":3,"evidence":[{"type":"observation","text":"Seven blue header bars of equal weight. The visitor counter gets the same treatment as the welcome."}],"why":"Nothing says where to look."},
+{"id":"proof","score":0,"evidence":[{"type":"quote","text":"Over 5,000 happy customers!"},{"type":"quote","text":"The UK's No.1 solar installer!!"},{"type":"quote","text":"Mr. T, Kent"}],"why":"The owner's records say 214 homes. Nobody can trace Mr T."},
+{"id":"objections","score":1,"evidence":[{"type":"quote","text":"even at night with our battery systems!"}],"why":"Winter, mess and price are the real worries. One is answered wrongly, the others not at all."},
+{"id":"cta_friction","score":2,"evidence":[{"type":"quote","text":"Click Here For A FREE Quote"},{"type":"measurement","text":"6 unlabelled fields. The main button links to #."}],"why":"The main button does nothing."},
+{"id":"mobile","score":1,"evidence":[{"type":"measurement","text":"968px wide on a 390px phone."}],"why":"A phone shows a shrunken desktop page."},
+{"id":"accessibility","score":2,"evidence":[{"type":"measurement","text":"No labels linked to fields, and 89% of the text is under 14px."}],"why":"Many of these customers are over 45."},
+{"id":"performance","score":null,"reason":"Read from a local file, so there is no network timing. The page is light."},
+{"id":"visual_taste","score":2,"evidence":[{"type":"observation","text":"Glossy gradients, striped background, five unrelated blues and a stock green button."}],"why":"The template is louder than the brand."},
+{"id":"engagement","score":0,"evidence":[{"type":"observation","text":"Nothing responds except links, and those go nowhere."}],"why":"There is nothing to do but fill in a form."},
+{"id":"currency","score":0,"evidence":[{"type":"quote","text":"Best viewed at 1024 x 768"},{"type":"measurement","text":"12 dated signs, including table layout, bevels, a visitor counter and a 2014 copyright line."}],"why":"It suggests the company may have closed."}]}

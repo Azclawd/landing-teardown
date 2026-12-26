@@ -1,0 +1,621 @@
+{
+  "source": "examples/sunnock/run/site/index.html",
+  "overflow": {
+    "320": 0,
+    "390": 0,
+    "768": 0,
+    "1024": 0,
+    "1440": 0,
+    "1920": 0
+  },
+  "cls": 0,
+  "invisible_after_scroll": [],
+  "blocks": [
+    {
+      "text": "Skip to content",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Sunnock Solar",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Your roof",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "The install",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Real homes",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Questions",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "01632 960 144",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Book a free survey",
+      "claims": [
+        "C9"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Drag the sun. See a house run on it.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We fit solar panels and batteries to homes in Kent and Sussex. This is one clear day in an example house.",
+      "claims": [
+        "C7",
+        "C18"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Book a free survey",
+      "claims": [
+        "C9"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "See prices",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "At 13:00 the battery is full, so the spare power goes to the grid.",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "Time of day",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "13:00",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "Roof makes",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "3.5 kW",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "House uses",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "0.7 kW",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "Battery",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "100%",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "Bought from the grid, whole day",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "0.0 kWh",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "Month",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "June",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "December",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "Battery",
+      "claims": [
+        "C18"
+      ],
+      "ui": "example house",
+      "quote": false
+    },
+    {
+      "text": "Now try it with your roof",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Turn the house to match yours and see what it would make. The guide price follows the number of panels. You shouldn’t have to phone us to find either out.",
+      "claims": [
+        "C10"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Drag the house to turn it",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "Your roof faces",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "south",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "Panels",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "10",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "Electricity you use in a year",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "3,200 kWh",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "It’s on your yearly bill summary.",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "Add an 8 kWh battery",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "It moves daytime power to the evening. It doesn’t make any more.",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "4,128kWh a year from your roof",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "More than you use in a year.",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "£9,500guide price, fitted. £6,100 without the battery",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "Check it with a free survey",
+      "claims": [
+        "C10",
+        "C11"
+      ],
+      "ui": "calculator",
+      "quote": false
+    },
+    {
+      "text": "An estimate from our surveyors’ planning figures. Shade and a steep or shallow roof can lower it a lot. The price includes scaffold, inverter and VAT. Making more than you use doesn’t mean a zero bill: summer makes extra, winter runs short.",
+      "claims": [
+        "C11"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Two days on your roof",
+      "claims": [
+        "C12"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Before we arrive",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "A surveyor measures the roof, checks the loft and tells you if it isn’t worth doing. We advise against about one roof in nine.",
+      "claims": [
+        "C9",
+        "C13"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Day one, morning",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Scaffold goes up and the rails go on. You’ll hear drilling until about lunch.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Day one, afternoon",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "The panels go up one at a time and clip to the rails.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Day two",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We fit the battery and inverter, switch over, and show you the app. Your power is off for about two hours.",
+      "claims": [
+        "C12"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Three roofs, one full year",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Meter readings from homes we fitted, shared with the owners’ permission. Not every roof is a good one.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Whitstable",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Lewes",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Tonbridge",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "4,010kWh made in 2025",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Ten panels facing south, on a 1930s semi.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "December made 83 kWh. June made 561.",
+      "claims": [
+        "C14"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "“The survey talked me out of the bigger system. I’ve told everyone about that.”",
+      "claims": [
+        "C15"
+      ],
+      "ui": "",
+      "quote": true
+    },
+    {
+      "text": "214 homes fitted in Kent and Sussex since 2019.",
+      "claims": [
+        "C16"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Fair questions",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "How much will I save?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We won’t guess on a website. It depends on your tariff, when you’re home and what you’re paid for exports. The survey gives you a written figure with the working shown.",
+      "claims": [
+        "C9"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Do panels work at night?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "No. They need daylight. A battery stores what you didn’t use during the day, which is what runs the house in the evening. In December there often isn’t much to store.",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "What’s guaranteed, and for how long?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "The panels for 25 years, the battery and inverter for 10, and our workmanship for 5.",
+      "claims": [
+        "C17"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "What if my roof isn’t suitable?",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "We’ll tell you at the survey, and there’s nothing to pay. We advise against about one roof in nine.",
+      "claims": [
+        "C9",
+        "C13"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Book a free roof survey",
+      "claims": [
+        "C9"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "It takes about an hour. You’ll get a drawing of your roof, a written estimate and a price that’s fixed for 30 days. Dilys Marchant or one of her two surveyors comes round, and nobody asks you to sign that day.",
+      "claims": [
+        "C9"
+      ],
+      "ui": "",
+      "quote": false
+    },
+    {
+      "text": "Where’s the roof?",
+      "claims": [],
+      "ui": "form",
+      "quote": false
+    },
+    {
+      "text": "Postcode",
+      "claims": [],
+      "ui": "form",
+      "quote": false
+    },
+    {
+      "text": "Next: pick a day",
+      "claims": [],
+      "ui": "form",
+      "quote": false
+    },
+    {
+      "text": "01632 960 144",
+      "claims": [],
+      "ui": "",
+      "quote": false
+    }
+  ],
+  "unnamed": [],
+  "upgrades": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7"
+  ],
+  "counts": {
+    "ranges": 4,
+    "tabs": 3,
+    "details": 4,
+    "forms": 1,
+    "buttons": 9
+  },
+  "dead_controls": [],
+  "errors": [],
+  "without_js": 0.9,
+  "reduced_hidden": [],
+  "reduced_still": true,
+  "moves_after_6s": true,
+  "has_pause": true,
+  "weight_kb": 53
+}

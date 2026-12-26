@@ -1,0 +1,11 @@
+{"schema_version":1,"fictional":true,"updated":"2026-12-26",
+"product":{"name":"Rotaquill","offer":"Rota software for care homes that warns you before a shift breaks your staffing rules.","capabilities":["Warns before you publish a rota that breaks a rule you have set","Staff see their shifts on their phone","Imports an existing rota from a spreadsheet"]},
+"audience":{"who":"Managers of single UK care homes who build the rota in a spreadsheet","language":["I'm doing the rota at the kitchen table again"]},
+"traffic":{"source":"Google Search ads","temperature":"cold","intent":"Replace the spreadsheet rota","query":"care home rota software","ad_headline":"Care home rotas without the spreadsheet"},
+"goal":{"action":"Book a 20-minute demo","cta":"Book a 20-minute demo","after_click":"Pick a time in a calendar"},
+"pricing":{"price":"£65 a month per home","terms":["Includes importing your current rota","Monthly contract"]},
+"proof":{"numbers":[{"claim":"61 care homes use Rotaquill","source":"Billing records, December 2026"}],"testimonials":[],"logos":[],"not_true":[]},
+"alternatives":[{"name":"A spreadsheet","why_people_stay":"They built it and it is free"},{"name":"Agency rota services","why_people_stay":"Someone else does it"}],
+"brand":{"constraints":"Black and white, Georgia","tone":"Warm, direct"},
+"stack":"WordPress","baseline":{"conversion_rate":0.02,"monthly_visitors":5200},
+"taste":{"love":[],"hate":[]},"unknown":[]}
